@@ -1006,5 +1006,131 @@
     "is_popular": true,
     "created_at": "2026-11-17T04:29:13.118Z"
   }
+},
+{
+  "model": "songs.song",
+  "pk": 73,
+  "fields": {
+    "title": "Love Options",
+    "artist": "BESTie",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/BESTie - Love Options.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "easy",
+    "category": "korean",
+    "is_popular": false,
+    "created_at": "2026-12-09T12:57:57.872Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 74,
+  "fields": {
+    "title": "HARU HARU",
+    "artist": "BIGBANG",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/BIGBANG - HARU HARU.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "easy",
+    "category": "korean",
+    "is_popular": false,
+    "created_at": "2026-12-09T12:57:57.962Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 75,
+  "fields": {
+    "title": "REDRED",
+    "artist": "CORTIS",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/CORTIS - REDRED.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "easy",
+    "category": "korean",
+    "is_popular": false,
+    "created_at": "2026-12-09T12:57:57.969Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 76,
+  "fields": {
+    "title": "Good Goodbye",
+    "artist": "HWASA",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/HWASA - Good Goodbye.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "easy",
+    "category": "korean",
+    "is_popular": false,
+    "created_at": "2026-12-09T12:57:57.974Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 77,
+  "fields": {
+    "title": "Killin' It Girl",
+    "artist": "j-hope",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/j-hope - Killin' It Girl.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "easy",
+    "category": "korean",
+    "is_popular": false,
+    "created_at": "2026-12-09T12:57:57.978Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 78,
+  "fields": {
+    "title": "Day by Day",
+    "artist": "T-ara",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/T-ara - Day by Day.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "easy",
+    "category": "korean",
+    "is_popular": false,
+    "created_at": "2026-12-09T12:57:57.984Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 79,
+  "fields": {
+    "title": "Trouble Maker",
+    "artist": "Trouble Maker",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Trouble Maker - Trouble Maker.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "easy",
+    "category": "korean",
+    "is_popular": false,
+    "created_at": "2026-12-09T12:57:57.986Z"
+  }
 }
 ]
