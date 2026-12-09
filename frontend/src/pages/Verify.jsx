@@ -13,7 +13,7 @@ export default function Verify() {
   const [devCode, setDevCode] = useState(state?.devCode);
   const [code, setCode] = useState("");
   const [error, setError] = useState("");
-  const [info, setInfo] = useState("");
+  const [info, setInfo] = useState(state?.notice || "");
   const [busy, setBusy] = useState(false);
   const [wait, setWait] = useState(RESEND_WAIT);
 
