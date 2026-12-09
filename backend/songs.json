@@ -1132,5 +1132,113 @@
     "is_popular": true,
     "created_at": "2026-12-09T12:57:57.986Z"
   }
+},
+{
+  "model": "songs.song",
+  "pk": 80,
+  "fields": {
+    "title": "I Am The Best",
+    "artist": "2NE1",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/2NE1 - I Am The Best.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "medium",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:34:48.846Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 81,
+  "fields": {
+    "title": "Playing With Fire",
+    "artist": "BLACKPINK",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/BLACKPINK - Playing With Fire.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "medium",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:34:48.858Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 82,
+  "fields": {
+    "title": "Love Scenario",
+    "artist": "iKON",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/iKON - Love Scenario.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "medium",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:34:48.866Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 83,
+  "fields": {
+    "title": "like JENNIE",
+    "artist": "JENNIE",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/JENNIE - like JENNIE.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "medium",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:34:48.871Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 84,
+  "fields": {
+    "title": "Eyes, Nose, Lips",
+    "artist": "TAEYANG",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/TAEYANG - Eyes, Nose, Lips.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "medium",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:34:48.882Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 85,
+  "fields": {
+    "title": "What is Love",
+    "artist": "TWICE",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/TWICE - What is Love.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "medium",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:34:48.891Z"
+  }
 }
 ]
