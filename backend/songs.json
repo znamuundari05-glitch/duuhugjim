@@ -1600,5 +1600,95 @@
     "is_popular": true,
     "created_at": "2026-12-09T15:13:13.598Z"
   }
+},
+{
+  "model": "songs.song",
+  "pk": 106,
+  "fields": {
+    "title": "WILDFLOWER",
+    "artist": "Billie Eilish",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Billie Eilish - WILDFLOWER.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "medium",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:20:07.862Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 107,
+  "fields": {
+    "title": "Die With A Smile",
+    "artist": "Lady Gaga, Bruno Mars",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Lady Gaga, Bruno Mars - Die With A Smile.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "medium",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:20:07.869Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 108,
+  "fields": {
+    "title": "Young And Beautiful",
+    "artist": "Lana Del Rey",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Lana Del Rey - Young And Beautiful.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "medium",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:20:07.872Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 109,
+  "fields": {
+    "title": "deja vu",
+    "artist": "Olivia Rodrigo",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Olivia Rodrigo - deja vu.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "medium",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:20:07.875Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 110,
+  "fields": {
+    "title": "One Of The Girls",
+    "artist": "The Weeknd, JENNIE, Lily-Rose Depp",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/The Weeknd, JENNIE, Lily-Rose Depp - One Of The Girls.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "medium",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:20:07.878Z"
+  }
 }
 ]
