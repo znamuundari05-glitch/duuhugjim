@@ -74,6 +74,9 @@ class Command(BaseCommand):
             self.stdout.write(self.style.WARNING("\nТуршилт (--dry-run): юу ч байршуулаагүй."))
             return
 
+        private = call(f"{API}/repos/{repo}", token).get("private", False)
+        self.stdout.write(f"Repo: {'PRIVATE — Render-т GITHUB_TOKEN хэрэгтэй' if private else 'нийтийн'}
+")
         release = self._release(repo, tag, token)
         existing = {a["name"]: a for a in call(release["url"] + "/assets", token)}
         upload_base = release["upload_url"].split("{")[0]
@@ -90,7 +93,7 @@ class Command(BaseCommand):
 
             if asset_name in existing:
                 if not opts["force"]:
-                    url = existing[asset_name]["browser_download_url"]
+                    url = self._asset_url(existing[asset_name], private)
                     Song.objects.filter(pk=s.pk).update(audio_url=url)
                     self.stdout.write(f"  =  {asset_name}  (аль хэдийн байна, холбоосыг нь бичив)")
                     done += 1
@@ -105,7 +108,7 @@ class Command(BaseCommand):
                 self.stderr.write(self.style.ERROR(f"  ✗  {asset_name}: {e.code} {e.reason}"))
                 failed += 1
                 continue
-            Song.objects.filter(pk=s.pk).update(audio_url=asset["browser_download_url"])
+            Song.objects.filter(pk=s.pk).update(audio_url=self._asset_url(asset, private))
             self.stdout.write(f"  ✓  {asset_name}  ({len(data) / 1048576:.1f} MB)  {s.artist} - {s.title}")
             done += 1
 
@@ -114,6 +117,11 @@ class Command(BaseCommand):
         self.stdout.write(style(f"Дууслаа — байршуулсан {done}, алдаа {failed}."))
 
         self._write_fixture()
+
+    @staticmethod
+    def _asset_url(asset, private):
+        """Private repo-гийн файлыг зөвхөн API холбоосоор, token-той татна."""
+        return asset["url"] if private else asset["browser_download_url"]
 
     def _write_fixture(self):
         """Render дээр ачаалагдах songs.json-г шинэчилнэ (deploy үед seed_songs уншина)."""

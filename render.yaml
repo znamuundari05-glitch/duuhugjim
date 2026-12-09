@@ -20,6 +20,10 @@ services:
         fromDatabase:
           name: duuhugjim-db
           property: connectionString
+      # Repo private бол дууны файлыг GitHub-аас татахад хэрэгтэй.
+      # Dashboard дээр бөглөнө (sync: false тул repo-д хадгалагдахгүй).
+      - key: GITHUB_TOKEN
+        sync: false
       # Админ хэрэглэгч — доорх 3-ыг Render-ийн Dashboard дээр бөглөвөл
       # эхний deploy дээр /admin/-д нэвтрэх хэрэглэгч автоматаар үүснэ.
       # sync: false тул утга нь repo-д хадгалагдахгүй. Хэрэггүй бол хоосон орхино.

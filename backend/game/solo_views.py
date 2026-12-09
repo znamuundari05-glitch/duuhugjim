@@ -1,11 +1,12 @@
 """Ганцаарчилсан горим: дууны хэсэг сонсоод 5 оролдлогоор таана."""
 import mimetypes
+import os
 from datetime import timedelta
 from pathlib import Path
 
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from django.db.models import Count, Q, Sum
 from django.http import FileResponse, StreamingHttpResponse
@@ -19,6 +20,23 @@ from songs.models import Song
 
 from .logic import CLIP_DURATIONS, solo_points
 from .models import GameSession
+
+
+class _DropAuthOnRedirect(HTTPRedirectHandler):
+    """Өөр хост руу чиглүүлэхэд Authorization толгойг хаяна.
+
+    GitHub нь файлыг S3 руу чиглүүлдэг бөгөөд S3 нь танихгүй Authorization
+    толгойг хүлээж авалгүй 400 буцаадаг.
+    """
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        new = super().redirect_request(req, fp, code, msg, headers, newurl)
+        if new is not None and urlparse(newurl).hostname != req.host:
+            new.headers = {k: v for k, v in new.headers.items() if k.lower() != "authorization"}
+        return new
+
+
+_opener = build_opener(_DropAuthOnRedirect)
 
 
 def has_audio(song):
@@ -115,8 +133,16 @@ def audio(request, session_id):
     if song.audio_url:
         if urlparse(song.audio_url).scheme not in ("http", "https"):
             return Response({"detail": "Дууны холбоос буруу"}, status=status.HTTP_404_NOT_FOUND)
+        headers = {"User-Agent": "ayalguu-game"}
+        # Private repo-гийн GitHub Release файл нэвтрэлт шаарддаг.
+        if urlparse(song.audio_url).hostname == "api.github.com":
+            token = os.environ.get("GITHUB_TOKEN")
+            if not token:
+                return Response({"detail": "GITHUB_TOKEN тохируулаагүй байна"}, status=status.HTTP_502_BAD_GATEWAY)
+            headers["Authorization"] = f"Bearer {token}"
+            headers["Accept"] = "application/octet-stream"
         try:
-            remote = urlopen(Request(song.audio_url, headers={"User-Agent": "ayalguu-game"}), timeout=20)
+            remote = _opener.open(Request(song.audio_url, headers=headers), timeout=20)
         except (URLError, HTTPError, OSError):
             return Response({"detail": "Дууг татаж чадсангүй"}, status=status.HTTP_502_BAD_GATEWAY)
         content_type = remote.headers.get("Content-Type") or mimetypes.guess_type(song.audio_url)[0] or "audio/mpeg"
