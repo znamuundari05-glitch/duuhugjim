@@ -1510,5 +1510,95 @@
     "is_popular": true,
     "created_at": "2026-12-09T15:04:15.420Z"
   }
+},
+{
+  "model": "songs.song",
+  "pk": 101,
+  "fields": {
+    "title": "I Wanna Be Yours",
+    "artist": "Arctic Monkeys",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Arctic Monkeys - I Wanna Be Yours.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "easy",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:13:13.498Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 102,
+  "fields": {
+    "title": "Baby",
+    "artist": "Justin Bieber",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Justin Bieber - Baby.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "easy",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:13:13.577Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 103,
+  "fields": {
+    "title": "Escapism",
+    "artist": "RAYE, 070 Shake",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/RAYE, 070 Shake - Escapism.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "easy",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:13:13.584Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 104,
+  "fields": {
+    "title": "Chandelier",
+    "artist": "Sia",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Sia - Chandelier.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "easy",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:13:13.592Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 105,
+  "fields": {
+    "title": "Snowman",
+    "artist": "Sia",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Sia - Snowman.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "easy",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:13:13.598Z"
+  }
 }
 ]
