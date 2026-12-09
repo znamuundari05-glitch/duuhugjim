@@ -1240,5 +1240,131 @@
     "is_popular": true,
     "created_at": "2026-12-09T14:34:48.891Z"
   }
+},
+{
+  "model": "songs.song",
+  "pk": 86,
+  "fields": {
+    "title": "If You",
+    "artist": "BIGBANG",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/BIGBANG - If You.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "hard",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:47:49.608Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 87,
+  "fields": {
+    "title": "LIES",
+    "artist": "BIGBANG",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/BIGBANG - LIES.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "hard",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:47:49.621Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 88,
+  "fields": {
+    "title": "MIC Drop",
+    "artist": "BTS",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/BTS - MIC Drop.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "hard",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:47:49.625Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 89,
+  "fields": {
+    "title": "Save ME",
+    "artist": "BTS",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/BTS - Save ME.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "hard",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:47:49.632Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 90,
+  "fields": {
+    "title": "Stay With Me",
+    "artist": "CHANYEOL, PUNCH",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/CHANYEOL, PUNCH - Stay With Me.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "hard",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:47:49.636Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 91,
+  "fields": {
+    "title": "Seoul City",
+    "artist": "JENNIE",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/JENNIE - Seoul City.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "hard",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:47:49.645Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 92,
+  "fields": {
+    "title": "My Love",
+    "artist": "Lee Seung Chul",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Lee Seung Chul - My Love.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "hard",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T14:47:49.651Z"
+  }
 }
 ]
