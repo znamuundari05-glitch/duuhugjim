@@ -75,8 +75,7 @@ class Command(BaseCommand):
             return
 
         private = call(f"{API}/repos/{repo}", token).get("private", False)
-        self.stdout.write(f"Repo: {'PRIVATE — Render-т GITHUB_TOKEN хэрэгтэй' if private else 'нийтийн'}
-")
+        self.stdout.write("Repo: " + ("PRIVATE — Render-т GITHUB_TOKEN хэрэгтэй" if private else "нийтийн"))
         release = self._release(repo, tag, token)
         existing = {a["name"]: a for a in call(release["url"] + "/assets", token)}
         upload_base = release["upload_url"].split("{")[0]
