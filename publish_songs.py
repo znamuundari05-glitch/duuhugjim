@@ -1,0 +1,84 @@
+"""Баазад байгаа дуунуудын mp3-г repo-д нэмж, songs.json-г шинэчилнэ.
+
+Амьд сайт (Render) руу дуу гаргах алхмыг нэг тушаал болгоно.
+
+    python publish_songs.py --dry-run          # юу нэмэгдэхийг харна
+    python publish_songs.py --limit 10         # 10 дуу нэмж commit хийнэ
+    python publish_songs.py --limit 10 --push  # commit хийгээд push хүртэл
+"""
+import argparse
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+BACKEND = ROOT / "backend"
+
+
+def git(*args, check=True):
+    r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+    if check and r.returncode:
+        sys.exit(f"git {' '.join(args)} амжилтгүй:\n{r.stderr}")
+    return r.stdout.strip()
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--limit", type=int, default=None, help="Энэ удаад хэдэн дуу нэмэх")
+    ap.add_argument("--push", action="store_true", help="commit хийгээд GitHub руу push хийнэ")
+    ap.add_argument("--dry-run", action="store_true", help="Юу ч өөрчлөхгүй, зөвхөн харуулна")
+    opts = ap.parse_args()
+
+    sys.path.insert(0, str(BACKEND))
+    os.chdir(BACKEND)
+    os.environ.setdefault("DJANGO_SETTINGS_MODULE", "config.settings")
+    import django
+
+    django.setup()
+    from django.core.management import call_command
+    from songs.models import Song
+
+    tracked = set(git("ls-files", "backend/media/songs").splitlines())
+    pending = []
+    for s in Song.objects.order_by("id"):
+        if not s.audio_file:
+            continue
+        p = Path(s.audio_file.path)
+        rel = f"backend/media/songs/{p.name}"
+        if p.is_file() and rel not in tracked:
+            pending.append((s, rel, p.stat().st_size))
+
+    if not pending:
+        print("Нэмэх шинэ дуу алга — бүгд аль хэдийн repo-д байна.")
+        return
+
+    batch = pending[: opts.limit] if opts.limit else pending
+    mb = sum(sz for _, _, sz in batch) / 1048576
+    print(f"Нэмэгдэх: {len(batch)} дуу ({mb:.0f} MB) | үлдэх: {len(pending) - len(batch)}\n")
+    for s, rel, sz in batch:
+        print(f"  {s.category:7} {s.difficulty:11} {sz/1048576:5.1f} MB  {s.artist} - {s.title}")
+
+    if opts.dry_run:
+        print("\nТуршилт (--dry-run): юу ч өөрчлөөгүй.")
+        return
+
+    git("add", "-f", "--", *[rel for _, rel, _ in batch])
+    with (BACKEND / "songs.json").open("w", encoding="utf-8") as fh:
+        call_command("dumpdata", "songs.Song", indent=2, stdout=fh)
+    git("add", "backend/songs.json")
+
+    cats = sorted({s.category for s, _, _ in batch})
+    git("commit", "-m", f"Дуу нэмэв: {len(batch)} ({', '.join(cats)})")
+    print(f"\ncommit хийгдлээ — {len(batch)} дуу.")
+
+    if opts.push:
+        print("push хийж байна...")
+        git("push", "origin", "main")
+        print("push дууслаа. Render 3-5 минутын дотор шинэчилнэ.")
+    else:
+        print("Push хийхэд:  git push origin main")
+
+
+if __name__ == "__main__":
+    main()
