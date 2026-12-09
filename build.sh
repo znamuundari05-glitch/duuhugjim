@@ -4,7 +4,10 @@ set -o errexit
 
 echo "--> Frontend build (React/Vite)"
 cd frontend
-npm ci
+# npm ci нь lockfile-аас яг таг суулгана. Хэрэв lockfile тухайн платформын
+# хоёртын файлыг агуулаагүй бол (npm-ийн optional dependency алдаа,
+# npm/cli#4828) npm install руу шилжиж аварна.
+npm ci || { echo "    npm ci бүтсэнгүй — npm install-аар дахин оролдож байна"; rm -rf node_modules; npm install; }
 npm run build
 cd ..
 
