@@ -168,6 +168,18 @@ EMAIL_BACKEND = os.environ.get(
 DEFAULT_FROM_EMAIL = os.environ.get(
     "DEFAULT_FROM_EMAIL", f"Аялгуу <{EMAIL_HOST_USER}>" if EMAIL_HOST_USER else "Аялгуу <no-reply@ayalguu.mn>"
 )
+# Production дээр и-мэйлийн тохиргоо дутуу бол бүртгэл чимээгүйхэн тасардаг:
+# код илгээгдэхийн оронд log руу хэвлэгдэж, хэрэглэгч хэзээ ч баталгаажуулж
+# чадахгүй. Тиймээс эхлэхдээ анхааруулна.
+if not DEBUG and EMAIL_BACKEND.endswith("console.EmailBackend"):
+    import sys
+
+    print(
+        "АНХААР: EMAIL_HOST_USER / EMAIL_HOST_PASSWORD тохируулаагүй тул "
+        "баталгаажуулах код и-мэйлээр ИЛГЭЭГДЭХГҮЙ (log дээр хэвлэгдэнэ). "
+        "Render-ийн Dashboard > Environment дээр бөглөнө үү.",
+        file=sys.stderr,
+    )
 # Нэг үйлчилгээ дээр frontend+backend хамт явбал CORS огт хэрэггүй.
 # Тусад нь байршуулбал CORS_ALLOWED_ORIGINS орчны хувьсагчид таслалаар жагсаана.
 CORS_ALLOWED_ORIGINS = [o.strip() for o in os.environ.get("CORS_ALLOWED_ORIGINS", "").split(",") if o.strip()] or [

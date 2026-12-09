@@ -24,6 +24,13 @@ services:
       # Dashboard дээр бөглөнө (sync: false тул repo-д хадгалагдахгүй).
       - key: GITHUB_TOKEN
         sync: false
+      # И-мэйл (баталгаажуулах код илгээх) — Gmail хаяг + App Password.
+      # Хоёуланг нь Render-ийн Dashboard дээр бөглөнө. Бөглөөгүй үед Django
+      # код илгээхийн оронд log дээр хэвлэдэг тул хэрэглэгчид и-мэйл очихгүй.
+      - key: EMAIL_HOST_USER
+        sync: false
+      - key: EMAIL_HOST_PASSWORD
+        sync: false
       # Админ хэрэглэгч — доорх 3-ыг Render-ийн Dashboard дээр бөглөвөл
       # эхний deploy дээр /admin/-д нэвтрэх хэрэглэгч автоматаар үүснэ.
       # sync: false тул утга нь repo-д хадгалагдахгүй. Хэрэггүй бол хоосон орхино.
