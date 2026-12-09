@@ -91,6 +91,8 @@ export default function GameBoard({ sessionId, initialSession, switching, onNext
     if (picked) send(() => soloApi.guess(session.id, picked.id));
   };
 
+  // "Шинэ хоолой" горим: долгионы оронд уншиж буй үг нь харагдана
+  const voiceMode = (session.lyrics?.length ?? 0) > 0;
   // Уншлага явж байхад мөрүүд дараалан тодорно (хугацаагаар нь тэнцүү хуваана)
   const lyricsCount = session.lyrics?.length ?? 0;
   const lyricsAt =
@@ -117,18 +119,21 @@ export default function GameBoard({ sessionId, initialSession, switching, onNext
         </span>
       </div>
 
-      <div className="stage-in" style={{ "--i": 3 }}>
-        <Waveform
-          seed={session.id}
-          progress={allowed ? player.position / allowed : 0}
-          playing={player.playing}
-          loading={loading && !player.error}
-        />
-      </div>
+      {/* Долгион нь аяыг төлөөлдөг — хоолойн горимд оронд нь үг нь гарна */}
+      {!voiceMode && (
+        <div className="stage-in" style={{ "--i": 3 }}>
+          <Waveform
+            seed={session.id}
+            progress={allowed ? player.position / allowed : 0}
+            playing={player.playing}
+            loading={loading && !player.error}
+          />
+        </div>
+      )}
 
       {/* "Шинэ хоолой": уншиж буй үг нь зэрэг гарч ирнэ */}
-      {session.lyrics?.length > 0 && (
-        <div className="stage-in lyrics-panel" style={{ "--i": 3.5 }}>
+      {voiceMode && (
+        <div className="stage-in lyrics-panel" style={{ "--i": 3 }}>
           <span className="section-label">Дууны үг</span>
           <div className="lyrics-lines">
             {session.lyrics.map((line, i) => (
