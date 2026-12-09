@@ -52,6 +52,7 @@ class Command(BaseCommand):
         parser.add_argument("--token", default=None, help="GitHub token (анхдагч: GITHUB_TOKEN орчны хувьсагч)")
         parser.add_argument("--dry-run", action="store_true", help="Юу болохыг харуулна, юу ч байршуулахгүй")
         parser.add_argument("--force", action="store_true", help="audio_url аль хэдийн байсан ч дахин байршуулна")
+        parser.add_argument("--limit", type=int, default=None, help="Энэ удаад хэдхэн дуу байршуулах (ж: --limit 10)")
 
     def handle(self, *args, **opts):
         token = opts["token"] or os.environ.get("GITHUB_TOKEN")
@@ -61,7 +62,11 @@ class Command(BaseCommand):
 
         songs = [s for s in Song.objects.order_by("id") if s.audio_file]
         todo = [s for s in songs if opts["force"] or not s.audio_url]
-        self.stdout.write(f"Нийт {len(songs)} дуу, байршуулах {len(todo)}.\n")
+        remaining = len(todo)
+        if opts["limit"]:
+            todo = todo[: opts["limit"]]
+        mb = sum(Path(s.audio_file.path).stat().st_size for s in todo if Path(s.audio_file.path).is_file()) / 1048576
+        self.stdout.write("Нийт %d дуу | байршуулах %d (%.0f MB) | үлдэх %d" % (len(songs), len(todo), mb, remaining - len(todo)))
         if not todo:
             self.stdout.write(self.style.SUCCESS("Бүх дуу аль хэдийн audio_url-тэй. Хийх зүйл алга."))
             return
@@ -124,6 +129,9 @@ class Command(BaseCommand):
         self.stdout.write("")
         style = self.style.SUCCESS if not failed else self.style.WARNING
         self.stdout.write(style(f"Дууслаа — байршуулсан {done}, алдаа {failed}."))
+        left = Song.objects.filter(audio_url="").exclude(audio_file="").count()
+        if left:
+            self.stdout.write("Үлдсэн %d дууг дараа нь мөн энэ тушаалаар нэмнэ (нэмэгдсэнийг нь алгасна)." % left)
 
         self._write_fixture()
 
