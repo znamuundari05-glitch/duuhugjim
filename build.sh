@@ -18,4 +18,14 @@ python manage.py collectstatic --no-input
 echo "--> Баазын migration"
 python manage.py migrate --no-input
 
+# Бааз хоосон байвал л дууг ачаална (админаар хийсэн засварыг дарж бичихгүй)
+echo "--> Дууны сан"
+python manage.py seed_songs
+
+# Админ хэрэглэгч — Render дээр DJANGO_SUPERUSER_* хувьсагчууд тохируулсан үед л үүснэ
+if [ -n "$DJANGO_SUPERUSER_USERNAME" ] && [ -n "$DJANGO_SUPERUSER_PASSWORD" ]; then
+  echo "--> Админ хэрэглэгч"
+  python manage.py createsuperuser --no-input --username "$DJANGO_SUPERUSER_USERNAME"     --email "${DJANGO_SUPERUSER_EMAIL:-admin@example.com}" || echo "    (аль хэдийн байна)"
+fi
+
 echo "--> Build дууслаа"

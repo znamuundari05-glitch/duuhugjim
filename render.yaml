@@ -20,6 +20,15 @@ services:
         fromDatabase:
           name: duuhugjim-db
           property: connectionString
+      # Админ хэрэглэгч — доорх 3-ыг Render-ийн Dashboard дээр бөглөвөл
+      # эхний deploy дээр /admin/-д нэвтрэх хэрэглэгч автоматаар үүснэ.
+      # sync: false тул утга нь repo-д хадгалагдахгүй. Хэрэггүй бол хоосон орхино.
+      - key: DJANGO_SUPERUSER_USERNAME
+        sync: false
+      - key: DJANGO_SUPERUSER_EMAIL
+        sync: false
+      - key: DJANGO_SUPERUSER_PASSWORD
+        sync: false
 
 databases:
   - name: duuhugjim-db

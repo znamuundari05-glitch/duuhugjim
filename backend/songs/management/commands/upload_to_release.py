@@ -20,6 +20,7 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
+from django.core.management import call_command
 from django.core.management.base import BaseCommand, CommandError
 
 from songs.models import Song
@@ -111,6 +112,27 @@ class Command(BaseCommand):
         self.stdout.write("")
         style = self.style.SUCCESS if not failed else self.style.WARNING
         self.stdout.write(style(f"Дууслаа — байршуулсан {done}, алдаа {failed}."))
+
+        self._write_fixture()
+
+    def _write_fixture(self):
+        """Render дээр ачаалагдах songs.json-г шинэчилнэ (deploy үед seed_songs уншина)."""
+        from django.conf import settings
+
+        path = Path(settings.BASE_DIR) / "songs.json"
+        with path.open("w", encoding="utf-8") as fh:
+            call_command("dumpdata", "songs.Song", indent=2, stdout=fh)
+        with_url = Song.objects.exclude(audio_url="").count()
+        self.stdout.write("")
+        self.stdout.write(self.style.SUCCESS(f"songs.json шинэчлэгдлээ — {with_url} дуу audio_url-тэй."))
+        if with_url < Song.objects.count():
+            self.stdout.write(
+                self.style.WARNING(
+                    f"АНХААР: {Song.objects.count() - with_url} дуу audio_url-гүй байна. "
+                    "Эдгээр нь Render дээр тоглохгүй."
+                )
+            )
+        self.stdout.write("Дараа нь: git add backend/songs.json && git commit && git push")
 
     def _release(self, repo, tag, token):
         try:
