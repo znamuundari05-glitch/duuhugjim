@@ -1780,5 +1780,95 @@
     "is_popular": true,
     "created_at": "2026-12-09T15:26:53.085Z"
   }
+},
+{
+  "model": "songs.song",
+  "pk": 116,
+  "fields": {
+    "title": "Ordinary",
+    "artist": "Alex Warren",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Alex Warren - Ordinary.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "expert",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:31:38.330Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 117,
+  "fields": {
+    "title": "It's You",
+    "artist": "Ali Gatie",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Ali Gatie - It's You.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "expert",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:31:38.340Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 118,
+  "fields": {
+    "title": "7 rings",
+    "artist": "Ariana Grande",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Ariana Grande - 7 rings.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "expert",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:31:38.342Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 119,
+  "fields": {
+    "title": "Dracula",
+    "artist": "Tame Impala",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Tame Impala - Dracula.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "expert",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:31:38.345Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 120,
+  "fields": {
+    "title": "Sweater Weather",
+    "artist": "The Neighbourhood",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/The Neighbourhood - Sweater Weather.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "expert",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:31:38.349Z"
+  }
 }
 ]
