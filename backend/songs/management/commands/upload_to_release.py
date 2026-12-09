@@ -74,7 +74,17 @@ class Command(BaseCommand):
             self.stdout.write(self.style.WARNING("\nТуршилт (--dry-run): юу ч байршуулаагүй."))
             return
 
-        private = call(f"{API}/repos/{repo}", token).get("private", False)
+        try:
+            info = call(f"{API}/repos/{repo}", token)
+        except HTTPError as e:
+            hint = {
+                401: "Token буруу эсвэл хүчингүй. backend/.env дэх GITHUB_TOKEN-ээ шалгана уу "
+                     "(тэнцүүгийн тэмдэг хоёр болоогүй эсэх, хашилтгүй байх).",
+                403: "Token-д энэ repo-гийн эрх алга. Contents: Read and write эрхийг өгнө үү.",
+                404: f"{repo} олдсонгүй, эсвэл token-д хандах эрх алга.",
+            }.get(e.code, "")
+            raise CommandError(f"GitHub API {e.code} {e.reason}. {hint}")
+        private = info.get("private", False)
         self.stdout.write("Repo: " + ("PRIVATE — Render-т GITHUB_TOKEN хэрэгтэй" if private else "нийтийн"))
         release = self._release(repo, tag, token)
         existing = {a["name"]: a for a in call(release["url"] + "/assets", token)}
