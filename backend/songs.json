@@ -1438,5 +1438,77 @@
     "is_popular": true,
     "created_at": "2026-12-09T14:57:44.099Z"
   }
+},
+{
+  "model": "songs.song",
+  "pk": 97,
+  "fields": {
+    "title": "LOSER",
+    "artist": "BIGBANG",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/BIGBANG - LOSER.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "impossible",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:04:15.337Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 98,
+  "fields": {
+    "title": "Start",
+    "artist": "Gaho",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Gaho - Start.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "impossible",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:04:15.378Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 99,
+  "fields": {
+    "title": "Seven",
+    "artist": "Jungkook",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Jungkook - Seven.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "impossible",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:04:15.408Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 100,
+  "fields": {
+    "title": "Once Again",
+    "artist": "Mad Clown, Kim Na Young",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Mad Clown, Kim Na Young - Once Again.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "impossible",
+    "category": "korean",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:04:15.420Z"
+  }
 }
 ]
