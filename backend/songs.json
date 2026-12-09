@@ -1021,7 +1021,7 @@
     "clip_start": 0,
     "difficulty": "easy",
     "category": "korean",
-    "is_popular": false,
+    "is_popular": true,
     "created_at": "2026-12-09T12:57:57.872Z"
   }
 },
@@ -1039,7 +1039,7 @@
     "clip_start": 0,
     "difficulty": "easy",
     "category": "korean",
-    "is_popular": false,
+    "is_popular": true,
     "created_at": "2026-12-09T12:57:57.962Z"
   }
 },
@@ -1057,7 +1057,7 @@
     "clip_start": 0,
     "difficulty": "easy",
     "category": "korean",
-    "is_popular": false,
+    "is_popular": true,
     "created_at": "2026-12-09T12:57:57.969Z"
   }
 },
@@ -1075,7 +1075,7 @@
     "clip_start": 0,
     "difficulty": "easy",
     "category": "korean",
-    "is_popular": false,
+    "is_popular": true,
     "created_at": "2026-12-09T12:57:57.974Z"
   }
 },
@@ -1093,7 +1093,7 @@
     "clip_start": 0,
     "difficulty": "easy",
     "category": "korean",
-    "is_popular": false,
+    "is_popular": true,
     "created_at": "2026-12-09T12:57:57.978Z"
   }
 },
@@ -1111,7 +1111,7 @@
     "clip_start": 0,
     "difficulty": "easy",
     "category": "korean",
-    "is_popular": false,
+    "is_popular": true,
     "created_at": "2026-12-09T12:57:57.984Z"
   }
 },
@@ -1129,7 +1129,7 @@
     "clip_start": 0,
     "difficulty": "easy",
     "category": "korean",
-    "is_popular": false,
+    "is_popular": true,
     "created_at": "2026-12-09T12:57:57.986Z"
   }
 }
