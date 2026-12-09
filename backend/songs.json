@@ -1870,5 +1870,95 @@
     "is_popular": true,
     "created_at": "2026-12-09T15:31:38.349Z"
   }
+},
+{
+  "model": "songs.song",
+  "pk": 121,
+  "fields": {
+    "title": "Set Fire to the Rain",
+    "artist": "Adele",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Adele - Set Fire to the Rain.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "impossible",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:36:35.468Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 122,
+  "fields": {
+    "title": "hate that i made you love me",
+    "artist": "Ariana Grande",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Ariana Grande - hate that i made you love me.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "impossible",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:36:35.474Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 123,
+  "fields": {
+    "title": "BIRDS OF A FEATHER",
+    "artist": "Billie Eilish",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Billie Eilish - BIRDS OF A FEATHER.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "impossible",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:36:35.478Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 124,
+  "fields": {
+    "title": "Girls Like You",
+    "artist": "Maroon 5",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Maroon 5 - Girls Like You.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "impossible",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:36:35.481Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 125,
+  "fields": {
+    "title": "Last Christmas",
+    "artist": "Wham!",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Wham! - Last Christmas.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "impossible",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:36:35.483Z"
+  }
 }
 ]
