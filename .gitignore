@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+backend/venv/
+.venv/
+
+# Нууц тохиргоо
+.env
+backend/.env
+
+# Локал бааз ба нөөц
+backend/db.sqlite3
+backend/db.sqlite3.*
+backend/*.json.backup
+backend/backup-before-delete-*.json
+
+# Дууны файлууд (263 MB) — repo-д оруулахгүй
+backend/media/songs/*
+!backend/media/songs/.gitkeep
+!backend/media/songs/incoming/
+backend/media/songs/incoming/*
+!backend/media/songs/incoming/ЗААВАР.txt
+backend/media/covers/*
+!backend/media/covers/.gitkeep
+
+# collectstatic гаралт
+backend/staticfiles/
+
+# Frontend
+node_modules/
+frontend/dist/
+
+# Засварлагчийн түр файлууд
+.DS_Store
+*.swp

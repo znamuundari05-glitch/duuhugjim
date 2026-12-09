@@ -1,0 +1,28 @@
+# Render Blueprint — Dashboard дээр "New > Blueprint" сонгоод энэ repo-г зааж өгнө.
+services:
+  - type: web
+    name: duuhugjim
+    runtime: python
+    plan: free
+    buildCommand: "./build.sh"
+    # Daphne — WebSocket (олон хүнтэй өрөө) ажиллахын тулд ASGI сервер хэрэгтэй.
+    startCommand: "cd backend && daphne -b 0.0.0.0 -p $PORT config.asgi:application"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: NODE_VERSION
+        value: 22.19.0
+      - key: SECRET_KEY
+        generateValue: true      # Render өөрөө урт санамсаргүй түлхүүр үүсгэнэ
+      - key: DEBUG
+        value: "false"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: duuhugjim-db
+          property: connectionString
+
+databases:
+  - name: duuhugjim-db
+    plan: free                   # АНХААР: үүсгэснээс хойш 30 хоногт устана
+    databaseName: duuhugjim
+    user: duuhugjim

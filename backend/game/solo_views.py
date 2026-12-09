@@ -1,6 +1,7 @@
 """Ганцаарчилсан горим: дууны хэсэг сонсоод 5 оролдлогоор таана."""
 import mimetypes
 from datetime import timedelta
+from pathlib import Path
 
 from django.db.models import Count, Q, Sum
 from django.http import FileResponse
@@ -14,6 +15,20 @@ from songs.models import Song
 
 from .logic import CLIP_DURATIONS, solo_points
 from .models import GameSession
+
+
+def has_audio(song):
+    """Дууны файл бодитоор дискэн дээр байгаа эсэх."""
+    return bool(song.audio_file) and song.audio_file.storage.exists(song.audio_file.name)
+
+
+def pick_song(songs, recent):
+    """Файл нь байгаа дууг санамсаргүй сонгоно. Саяхан гарсныг эхэлж алгасна."""
+    for qs in (songs.exclude(id__in=recent), songs):
+        for song in qs.order_by("?")[:50]:
+            if has_audio(song):
+                return song
+    return None
 
 
 def session_data(session):
@@ -59,7 +74,7 @@ def start(request):
         songs = songs.filter(is_popular=True)
     # Саяхан тоглосон дуунуудыг давтахгүй байхыг хичээнэ
     recent = request.data.get("exclude", [])
-    song = songs.exclude(id__in=recent).order_by("?").first() or songs.order_by("?").first()
+    song = pick_song(songs, recent)
     if song is None:
         label = dict(Song.Category.choices)[category]
         return Response(
@@ -89,8 +104,15 @@ def detail(request, session_id):
 def audio(request, session_id):
     """Файлын нэрээр хариу ил гарахгүйн тулд аудиог session-ээр дамжуулна."""
     session = get_object_or_404(GameSession.objects.select_related("song"), id=session_id)
-    content_type = mimetypes.guess_type(session.song.audio_file.name)[0] or "audio/mpeg"
-    return FileResponse(session.song.audio_file.open("rb"), content_type=content_type)
+    name = session.song.audio_file.name
+    content_type = mimetypes.guess_type(name)[0] or "audio/mpeg"
+    try:
+        handle = session.song.audio_file.open("rb")
+    except (FileNotFoundError, ValueError):
+        # Файл дискнээс алга болсон бол 500 биш, ойлгомжтой 404 буцаана.
+        return Response({"detail": "Дууны файл олдсонгүй"}, status=status.HTTP_404_NOT_FOUND)
+    # Жинхэнэ файлын нэрийг Content-Disposition-оор задруулахгүй (дууны нэр нь хариу!).
+    return FileResponse(handle, content_type=content_type, filename=f"clip{Path(name).suffix or '.mp3'}")
 
 
 @api_view(["POST"])
