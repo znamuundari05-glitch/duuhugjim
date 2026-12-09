@@ -3,8 +3,12 @@ import mimetypes
 from datetime import timedelta
 from pathlib import Path
 
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlparse
+from urllib.request import Request, urlopen
+
 from django.db.models import Count, Q, Sum
-from django.http import FileResponse
+from django.http import FileResponse, StreamingHttpResponse
 from django.shortcuts import get_object_or_404
 from django.utils import timezone
 from rest_framework import permissions, status
@@ -18,8 +22,8 @@ from .models import GameSession
 
 
 def has_audio(song):
-    """Дууны файл бодитоор дискэн дээр байгаа эсэх."""
-    return bool(song.audio_file) and song.audio_file.storage.exists(song.audio_file.name)
+    """Тоглуулах эх сурвалж (гадаад URL эсвэл дискэн дээрх файл) байгаа эсэх."""
+    return song.has_audio
 
 
 def pick_song(songs, recent):
@@ -104,10 +108,34 @@ def detail(request, session_id):
 def audio(request, session_id):
     """Файлын нэрээр хариу ил гарахгүйн тулд аудиог session-ээр дамжуулна."""
     session = get_object_or_404(GameSession.objects.select_related("song"), id=session_id)
-    name = session.song.audio_file.name
+    song = session.song
+
+    # Гадаад холбоостой бол сервер дамжуулж өгнө. Redirect хийвэл хөтчийн
+    # Network самбарт URL (= дууны нэр) харагдаж, хариу задарна.
+    if song.audio_url:
+        if urlparse(song.audio_url).scheme not in ("http", "https"):
+            return Response({"detail": "Дууны холбоос буруу"}, status=status.HTTP_404_NOT_FOUND)
+        try:
+            remote = urlopen(Request(song.audio_url, headers={"User-Agent": "ayalguu-game"}), timeout=20)
+        except (URLError, HTTPError, OSError):
+            return Response({"detail": "Дууг татаж чадсангүй"}, status=status.HTTP_502_BAD_GATEWAY)
+        content_type = remote.headers.get("Content-Type") or mimetypes.guess_type(song.audio_url)[0] or "audio/mpeg"
+
+        def stream(handle=remote, chunk=64 * 1024):
+            with handle:
+                while data := handle.read(chunk):
+                    yield data
+
+        response = StreamingHttpResponse(stream(), content_type=content_type)
+        if remote.headers.get("Content-Length"):
+            response["Content-Length"] = remote.headers["Content-Length"]
+        response["Content-Disposition"] = 'inline; filename="clip.mp3"'
+        return response
+
+    name = song.audio_file.name
     content_type = mimetypes.guess_type(name)[0] or "audio/mpeg"
     try:
-        handle = session.song.audio_file.open("rb")
+        handle = song.audio_file.open("rb")
     except (FileNotFoundError, ValueError):
         # Файл дискнээс алга болсон бол 500 биш, ойлгомжтой 404 буцаана.
         return Response({"detail": "Дууны файл олдсонгүй"}, status=status.HTTP_404_NOT_FOUND)

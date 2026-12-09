@@ -18,7 +18,13 @@ class Song(models.Model):
     artist = models.CharField(max_length=200)
     genre = models.CharField(max_length=100, blank=True)
     year = models.PositiveIntegerField(null=True, blank=True)
-    audio_file = models.FileField(upload_to="songs/")
+    # Дуу нь локал файл ЭСВЭЛ гадаад URL-аар байж болно.
+    # Render дээр диск цэвэрлэгддэг тул audio_url (жишээ нь GitHub Release)
+    # ашиглавал файлыг repo-д оруулах шаардлагагүй.
+    audio_file = models.FileField(upload_to="songs/", blank=True)
+    audio_url = models.URLField(
+        max_length=500, blank=True, help_text="Гадаад шууд холбоос (.mp3). Бөглөвөл локал файлын оронд үүнийг ашиглана."
+    )
     cover = models.ImageField(upload_to="covers/", blank=True, null=True)
     clip_start = models.PositiveIntegerField(default=0, help_text="'Эхнээс нь' унтраалттай үед хэдэн секундээс эхлэх")
     difficulty = models.CharField(max_length=12, choices=Difficulty.choices, default=Difficulty.MEDIUM)
@@ -30,3 +36,10 @@ class Song(models.Model):
 
     def __str__(self):
         return f"{self.artist} - {self.title}"
+
+    @property
+    def has_audio(self):
+        """Тоглуулах боломжтой эх сурвалж (URL эсвэл бодитоор байгаа файл) байгаа эсэх."""
+        if self.audio_url:
+            return True
+        return bool(self.audio_file) and self.audio_file.storage.exists(self.audio_file.name)
