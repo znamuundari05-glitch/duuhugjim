@@ -1690,5 +1690,95 @@
     "is_popular": true,
     "created_at": "2026-12-09T15:20:07.878Z"
   }
+},
+{
+  "model": "songs.song",
+  "pk": 111,
+  "fields": {
+    "title": "Love Me Harder",
+    "artist": "Ariana Grande, The Weeknd",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Ariana Grande, The Weeknd - Love Me Harder.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "hard",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:26:53.070Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 112,
+  "fields": {
+    "title": "Attention",
+    "artist": "Charlie Puth",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Charlie Puth - Attention.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "hard",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:26:53.077Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 113,
+  "fields": {
+    "title": "We Don't Talk Anymore",
+    "artist": "Charlie Puth",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Charlie Puth - We Don't Talk Anymore.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "hard",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:26:53.080Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 114,
+  "fields": {
+    "title": "Beauty And A Beat",
+    "artist": "Justin Bieber",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Justin Bieber - Beauty And A Beat.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "hard",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:26:53.083Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 115,
+  "fields": {
+    "title": "La La La",
+    "artist": "Naughty Boy",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Naughty Boy - La La La.mp3",
+    "audio_url": "",
+    "cover": "",
+    "clip_start": 0,
+    "difficulty": "hard",
+    "category": "foreign",
+    "is_popular": true,
+    "created_at": "2026-12-09T15:26:53.085Z"
+  }
 }
 ]
