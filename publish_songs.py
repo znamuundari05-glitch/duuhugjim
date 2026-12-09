@@ -19,10 +19,11 @@ BACKEND = ROOT / "backend"
 
 
 def git(*args, check=True):
-    r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+    # encoding=utf-8 — кирилл нэртэй файлыг Windows-ийн cp1252-оор уншихад алдаа гардаг
+    r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if check and r.returncode:
         sys.exit(f"git {' '.join(args)} амжилтгүй:\n{r.stderr}")
-    return r.stdout.strip()
+    return (r.stdout or '').strip()
 
 
 def main():
@@ -43,7 +44,8 @@ def main():
     from django.core.management import call_command
     from songs.models import Song
 
-    tracked = set(git("ls-files", "backend/media/songs").splitlines())
+    # core.quotepath=false — кирилл нэртэй файлыг git эскейп хийхгүй, жинхэнэ нэрээр нь өгнө
+    tracked = set(git("-c", "core.quotepath=false", "ls-files", "backend/media/songs").splitlines())
     songs = Song.objects.order_by("-id" if opts.newest else "id")
     if opts.category:
         songs = songs.filter(category=opts.category)
