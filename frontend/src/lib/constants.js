@@ -6,6 +6,23 @@ export const DIFFICULTIES = [
   { key: "impossible", label: "Боломжгүй", desc: "Хамгийн ховор бүтээлүүд", mult: "×3" },
 ];
 
+/**
+ * "Шинэ хоолой" — ая биш, дууны үгийг хиймэл хоолойгоор уншиж сонсгоно.
+ * Зөвхөн Монгол ангилалд гарна, дуунуудыг нь амархан түвшнээс авна.
+ */
+export const VOICE_TIER = {
+  key: "voice",
+  label: "Шинэ хоолой",
+  desc: "Ая байхгүй — дууны үгийг шүлэг шиг уншина",
+  mult: "×1.5",
+};
+
+/** Тухайн ангилалд харагдах түвшнүүд. */
+export const tiersFor = (category) =>
+  category === "mongol" ? [...DIFFICULTIES, VOICE_TIER] : DIFFICULTIES;
+
+export const isVoiceTier = (key) => key === VOICE_TIER.key;
+
 /** Дууны ангилал — navbar-аас сонгоно. key нь backend-ийн Song.Category-тэй таарна. */
 export const CATEGORIES = [
   { key: "mongol", label: "Монгол", desc: "Монгол дуунууд" },
@@ -33,7 +50,8 @@ export const LEVEL_EFFECTS = {
 };
 export const levelEffect = (key) => LEVEL_EFFECTS[key] ?? null;
 
-export const difficultyLabel = (key) => DIFFICULTIES.find((d) => d.key === key)?.label ?? key;
+export const difficultyLabel = (key) =>
+  [...DIFFICULTIES, VOICE_TIER].find((d) => d.key === key)?.label ?? key;
 
 const SETTINGS_KEY = "ayalguu.settings";
 const RECENT_KEY = "ayalguu.recent";

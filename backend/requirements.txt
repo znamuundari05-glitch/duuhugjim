@@ -8,3 +8,4 @@ psycopg[binary]
 mutagen
 whitenoise>=6.6
 dj-database-url>=2.1
+edge-tts>=6.0

@@ -51,13 +51,21 @@ class Command(BaseCommand):
             for a, t in Song.objects.values_list("artist", "title")
         }
 
-        added = 0
+        by_key = {
+            (s.artist.strip().casefold(), s.title.strip().casefold()): s
+            for s in Song.objects.all()
+        }
+
+        added = filled = 0
         for rec in records:
             if rec.get("model") != "songs.song":
                 continue
             fields = rec.get("fields", {})
             key = (fields.get("artist", "").strip().casefold(), fields.get("title", "").strip().casefold())
             if key in existing:
+                # Байгаа дуунд ЗӨВХӨН хоосон талбарыг нөхнө (засварыг дарж бичихгүй).
+                # "Шинэ хоолой"-н үг нь байгаа дуун дээр нэмэгддэг тул энэ хэрэгтэй.
+                filled += self._fill_blanks(by_key.get(key), fields, opts["dry_run"])
                 continue
             existing.add(key)
             added += 1
@@ -69,9 +77,33 @@ class Command(BaseCommand):
                 # pk-г дамжуулахгүй — амьд баазын дугаартай мөргөлдөхөөс сэргийлнэ
                 Song.objects.create(**{k: v for k, v in fields.items() if k not in SKIP_FIELDS})
 
-        if not added:
-            self.stdout.write(f"Баазад {count} дуу байна — нэмэх шинэ дуу алга.")
+        if filled:
+            self.stdout.write(f"  ~ {filled} дууны хоосон талбар нөхөгдлөө (үг г.м)")
+
+        if not added and not filled:
+            self.stdout.write(f"Баазад {count} дуу байна — нэмэх шинэ зүйл алга.")
         elif opts["dry_run"]:
             self.stdout.write(self.style.WARNING(f"Туршилт (--dry-run): {added} дуу нэмэгдэх байсан."))
         else:
             self.stdout.write(self.style.SUCCESS(f"Шинээр {added} дуу нэмэгдлээ. Нийт дуу: {Song.objects.count()}"))
+
+    # Байгаа дуун дээр нөхөж болох талбарууд: хоосон байвал л бичнэ
+    FILLABLE = ("lyrics", "lyrics_audio", "lyrics_duration")
+
+    def _fill_blanks(self, song, fields, dry_run=False):
+        """Байгаа дууны хоосон талбарыг fixture-ээс нөхнө. Нөхсөн бол 1 буцаана."""
+        if song is None:
+            return 0
+        changed = []
+        for name in self.FILLABLE:
+            new = fields.get(name)
+            if not new:
+                continue
+            if not getattr(song, name, None):
+                setattr(song, name, new)
+                changed.append(name)
+        if not changed:
+            return 0
+        if not dry_run:
+            song.save(update_fields=changed)
+        return 1

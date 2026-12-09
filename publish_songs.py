@@ -45,7 +45,9 @@ def main():
     from songs.models import Song
 
     # core.quotepath=false — кирилл нэртэй файлыг git эскейп хийхгүй, жинхэнэ нэрээр нь өгнө
-    tracked = set(git("-c", "core.quotepath=false", "ls-files", "backend/media/songs").splitlines())
+    tracked = set(
+        git("-c", "core.quotepath=false", "ls-files", "backend/media/songs", "backend/media/lyrics").splitlines()
+    )
     songs = Song.objects.order_by("-id" if opts.newest else "id")
     if opts.category:
         songs = songs.filter(category=opts.category)
@@ -58,7 +60,15 @@ def main():
         if p.is_file() and rel not in tracked:
             pending.append((s, rel, p.stat().st_size))
 
-    if not pending:
+    # "Шинэ хоолой" горимын уншлагууд — дууны файлаас тусдаа, хэмжээ нь бага
+    lyrics_pending = []
+    for s in Song.objects.exclude(lyrics_audio="").order_by("id"):
+        p = Path(s.lyrics_audio.path)
+        rel = f"backend/media/lyrics/{p.name}"
+        if p.is_file() and rel not in tracked:
+            lyrics_pending.append(rel)
+
+    if not pending and not lyrics_pending:
         where = f" ({opts.category} ангилалд)" if opts.category else ""
         print(f"Нэмэх шинэ дуу алга{where} — бүгд аль хэдийн repo-д байна.")
         return
@@ -68,19 +78,27 @@ def main():
     print(f"Нэмэгдэх: {len(batch)} дуу ({mb:.0f} MB) | үлдэх: {len(pending) - len(batch)}\n")
     for s, rel, sz in batch:
         print(f"  {s.category:7} {s.difficulty:11} {sz/1048576:5.1f} MB  {s.artist} - {s.title}")
+    if lyrics_pending:
+        print(f"\n  + {len(lyrics_pending)} уншлага (Шинэ хоолой)")
 
     if opts.dry_run:
         print("\nТуршилт (--dry-run): юу ч өөрчлөөгүй.")
         return
 
-    git("add", "-f", "--", *[rel for _, rel, _ in batch])
+    to_add = [rel for _, rel, _ in batch] + lyrics_pending
+    if to_add:
+        git("add", "-f", "--", *to_add)
     with (BACKEND / "songs.json").open("w", encoding="utf-8") as fh:
         call_command("dumpdata", "songs.Song", indent=2, stdout=fh)
     git("add", "backend/songs.json")
 
     cats = sorted({s.category for s, _, _ in batch})
-    git("commit", "-m", f"Дуу нэмэв: {len(batch)} ({', '.join(cats)})")
-    print(f"\ncommit хийгдлээ — {len(batch)} дуу.")
+    if batch:
+        message = f"Дуу нэмэв: {len(batch)} ({', '.join(cats)})"
+    else:
+        message = f"Уншлага нэмэв: {len(lyrics_pending)} (Шинэ хоолой)"
+    git("commit", "-m", message)
+    print(f"\ncommit хийгдлээ — {len(batch)} дуу, {len(lyrics_pending)} уншлага.")
 
     if opts.push:
         print("push хийж байна...")

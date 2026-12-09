@@ -32,10 +32,28 @@ class Song(models.Model):
         max_length=12, choices=Category.choices, default=Category.MONGOL, help_text="Монгол / Гадаад / Солонгос"
     )
     is_popular = models.BooleanField(default=False, help_text="'Алдартай' сан руу орох эсэх")
+    # "Шинэ хоолой" горим: дууны үгийг хиймэл хоолойгоор уншуулж таалгана.
+    # lyrics-ийг энд бөглөөд `python manage.py make_lyrics_audio` ажиллуулахад
+    # уншлагын файл болон түүний үргэлжлэх хугацаа автоматаар бөглөгдөнө.
+    lyrics = models.TextField(
+        blank=True, help_text="Дууны үг (мөр бүр тусдаа). Бөглөвөл 'Шинэ хоолой' горимд орно."
+    )
+    lyrics_audio = models.FileField(upload_to="lyrics/", blank=True, help_text="make_lyrics_audio үүсгэнэ")
+    lyrics_duration = models.FloatField(default=0, help_text="Уншлагын урт (секунд)")
     created_at = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
         return f"{self.artist} - {self.title}"
+
+    @property
+    def lyrics_lines(self):
+        """Үгийн хоосон биш мөрүүд."""
+        return [ln.strip() for ln in self.lyrics.splitlines() if ln.strip()]
+
+    @property
+    def has_lyrics_audio(self):
+        """'Шинэ хоолой' горимд тоглуулах боломжтой эсэх."""
+        return bool(self.lyrics_audio) and self.lyrics_audio.storage.exists(self.lyrics_audio.name)
 
     @property
     def has_audio(self):

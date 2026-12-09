@@ -91,6 +91,11 @@ export default function GameBoard({ sessionId, initialSession, switching, onNext
     if (picked) send(() => soloApi.guess(session.id, picked.id));
   };
 
+  // Уншлага явж байхад мөрүүд дараалан тодорно (хугацаагаар нь тэнцүү хуваана)
+  const lyricsCount = session.lyrics?.length ?? 0;
+  const lyricsAt =
+    lyricsCount === 0 ? 0 : finished || !player.playing ? lyricsCount : Math.ceil((player.position / allowed) * lyricsCount);
+
   const skip = () => send(() => soloApi.skip(session.id));
   const toggle = () => (player.playing ? player.stop() : player.play(allowed));
 
@@ -120,6 +125,25 @@ export default function GameBoard({ sessionId, initialSession, switching, onNext
           loading={loading && !player.error}
         />
       </div>
+
+      {/* "Шинэ хоолой": уншиж буй үг нь зэрэг гарч ирнэ */}
+      {session.lyrics?.length > 0 && (
+        <div className="stage-in lyrics-panel" style={{ "--i": 3.5 }}>
+          <span className="section-label">Дууны үг</span>
+          <div className="lyrics-lines">
+            {session.lyrics.map((line, i) => (
+              <p
+                key={`${session.id}-${i}`}
+                className={`lyrics-line ${lyricsAt > i ? "lit" : ""}`}
+                style={{ "--n": i }}
+              >
+                {line}
+              </p>
+            ))}
+          </div>
+          {!finished && <p className="hint">Сонсох хугацаа уртсах тусам үг нь нэмэгдэнэ</p>}
+        </div>
+      )}
 
       {/* Тоглуулах товч болон сонсох хугацааны алхмууд нэг мөрөнд */}
       <div className="stage-in controls-row" style={{ "--i": 4 }}>

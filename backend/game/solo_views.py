@@ -1,4 +1,5 @@
 """Ганцаарчилсан горим: дууны хэсэг сонсоод 5 оролдлогоор таана."""
+import math
 import mimetypes
 import os
 from datetime import timedelta
@@ -18,7 +19,7 @@ from rest_framework.response import Response
 
 from songs.models import Song
 
-from .logic import CLIP_DURATIONS, solo_points
+from .logic import VOICE, clip_durations, solo_points
 from .models import GameSession
 
 
@@ -44,16 +45,36 @@ def has_audio(song):
     return song.has_audio
 
 
-def pick_song(songs, recent):
-    """Файл нь байгаа дууг санамсаргүй сонгоно. Саяхан гарсныг эхэлж алгасна."""
+def pick_song(songs, recent, playable=has_audio):
+    """Тоглуулах боломжтой дууг санамсаргүй сонгоно. Саяхан гарсныг эхэлж алгасна."""
     for qs in (songs.exclude(id__in=recent), songs):
         for song in qs.order_by("?")[:50]:
-            if has_audio(song):
+            if playable(song):
                 return song
     return None
 
 
+def visible_lyrics(session, durations):
+    """Сонсох эрх нээгдсэн хугацаанд багтах үгийн мөрүүд.
+
+    Мөр бүрийг уншлагын урт дээр тэнцүү хуваана. Дуусаагүй тоглоомд цааш нь
+    илгээхгүй — ингэснээр хариуг урьдчилж харах боломжгүй.
+    """
+    song = session.song
+    lines = song.lyrics_lines
+    if not lines:
+        return []
+    finished = session.status != GameSession.Status.PLAYING
+    if finished:
+        return lines
+    allowed = durations[min(session.attempts_used, len(durations) - 1)]
+    total = song.lyrics_duration or durations[-1]
+    shown = math.ceil(len(lines) * min(1.0, allowed / total))
+    return lines[: max(1, shown)]
+
+
 def session_data(session):
+    durations = clip_durations(session.difficulty)
     data = {
         "id": str(session.id),
         "difficulty": session.difficulty,
@@ -61,12 +82,14 @@ def session_data(session):
         "popular_only": session.popular_only,
         "from_start": session.from_start,
         "clip_start": session.clip_start,
-        "durations": CLIP_DURATIONS,
-        "max_attempts": len(CLIP_DURATIONS),
+        "durations": durations,
+        "max_attempts": len(durations),
         "history": session.history,
         "status": session.status,
         "points": session.points,
     }
+    if session.difficulty == VOICE:
+        data["lyrics"] = visible_lyrics(session, durations)
     if session.status != GameSession.Status.PLAYING:
         song = session.song
         data["answer"] = {
@@ -83,25 +106,40 @@ def session_data(session):
 @permission_classes([permissions.AllowAny])
 def start(request):
     difficulty = request.data.get("difficulty", "easy")
-    if difficulty not in Song.Difficulty.values:
+    if difficulty not in Song.Difficulty.values and difficulty != VOICE:
         return Response({"detail": "Буруу түвшин"}, status=status.HTTP_400_BAD_REQUEST)
     category = request.data.get("category", Song.Category.MONGOL)
     if category not in Song.Category.values:
         return Response({"detail": "Буруу ангилал"}, status=status.HTTP_400_BAD_REQUEST)
     popular_only = bool(request.data.get("popular_only", False))
     from_start = bool(request.data.get("from_start", True))
-
-    songs = Song.objects.filter(difficulty=difficulty, category=category)
-    if popular_only:
-        songs = songs.filter(is_popular=True)
-    # Саяхан тоглосон дуунуудыг давтахгүй байхыг хичээнэ
     recent = request.data.get("exclude", [])
-    song = pick_song(songs, recent)
-    if song is None:
-        label = dict(Song.Category.choices)[category]
-        return Response(
-            {"detail": f"{label} ангилалд энэ түвшний дуу алга байна"}, status=status.HTTP_404_NOT_FOUND
-        )
+
+    if difficulty == VOICE:
+        # Хоолойн горим: зөвхөн монгол дуу, амархан түвшнээс, үг нь бичигдсэн нь
+        if category != Song.Category.MONGOL:
+            return Response(
+                {"detail": "Шинэ хоолой горим зөвхөн Монгол дуунд ажиллана"}, status=status.HTTP_400_BAD_REQUEST
+            )
+        songs = Song.objects.filter(
+            category=Song.Category.MONGOL, difficulty=Song.Difficulty.EASY
+        ).exclude(lyrics="")
+        song = pick_song(songs, recent, playable=lambda s: s.has_lyrics_audio)
+        if song is None:
+            return Response(
+                {"detail": "Үг нь уншуулсан дуу одоогоор алга байна"}, status=status.HTTP_404_NOT_FOUND
+            )
+    else:
+        songs = Song.objects.filter(difficulty=difficulty, category=category)
+        if popular_only:
+            songs = songs.filter(is_popular=True)
+        # Саяхан тоглосон дуунуудыг давтахгүй байхыг хичээнэ
+        song = pick_song(songs, recent)
+        if song is None:
+            label = dict(Song.Category.choices)[category]
+            return Response(
+                {"detail": f"{label} ангилалд энэ түвшний дуу алга байна"}, status=status.HTTP_404_NOT_FOUND
+            )
 
     user = request.user if request.user.is_authenticated else None
     session = GameSession.objects.create(
@@ -127,6 +165,16 @@ def audio(request, session_id):
     """Файлын нэрээр хариу ил гарахгүйн тулд аудиог session-ээр дамжуулна."""
     session = get_object_or_404(GameSession.objects.select_related("song"), id=session_id)
     song = session.song
+
+    # Хоолойн горимд ая биш, үгийн уншлагыг өгнө
+    if session.difficulty == VOICE:
+        if not song.has_lyrics_audio:
+            return Response({"detail": "Уншлагын файл олдсонгүй"}, status=status.HTTP_404_NOT_FOUND)
+        try:
+            handle = song.lyrics_audio.open("rb")
+        except (FileNotFoundError, ValueError):
+            return Response({"detail": "Уншлагын файл олдсонгүй"}, status=status.HTTP_404_NOT_FOUND)
+        return FileResponse(handle, content_type="audio/mpeg", filename="clip.mp3")
 
     # Гадаад холбоостой бол сервер дамжуулж өгнө. Redirect хийвэл хөтчийн
     # Network самбарт URL (= дууны нэр) харагдаж, хариу задарна.
@@ -193,7 +241,7 @@ def guess(request, session_id):
             session.status = GameSession.Status.WON
             session.points = solo_points(attempt, session.difficulty)
 
-    if session.status == GameSession.Status.PLAYING and session.attempts_used >= len(CLIP_DURATIONS):
+    if session.status == GameSession.Status.PLAYING and session.attempts_used >= len(clip_durations(session.difficulty)):
         session.status = GameSession.Status.LOST
     if session.status != GameSession.Status.PLAYING:
         session.finished_at = timezone.now()

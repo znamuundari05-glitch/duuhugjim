@@ -22,6 +22,7 @@
   --color-tier-hard: #a78bfa;
   --color-tier-expert: #f472b6;
   --color-tier-impossible: #fb7185;
+  --color-tier-voice: #fbbf24;
 
   --stage-tint: var(--color-accent);
   --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -507,4 +508,44 @@ input:disabled { opacity: 0.5; }
 }
 @media (prefers-reduced-motion: reduce) {
   .stage-in, .stage-pop, .shake, .reveal, .waveform.loading span { animation: none; }
+}
+
+
+/* --- "Шинэ хоолой" горим: уншиж буй дууны үг --- */
+.lyrics-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 18px;
+  border-radius: var(--radius, 14px);
+  background: color-mix(in oklab, var(--color-tier-voice) 8%, transparent);
+  border: 1px solid color-mix(in oklab, var(--color-tier-voice) 22%, transparent);
+}
+
+.lyrics-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lyrics-line {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  font-weight: 600;
+  color: var(--color-ink-faint);
+  opacity: 0.45;
+  transition: opacity 0.25s ease, color 0.25s ease;
+}
+
+/* Хоолой тэр мөрийг уншиж өнгөрөхөд тодорно */
+.lyrics-line.lit {
+  color: var(--color-ink);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lyrics-line {
+    transition: none;
+  }
 }

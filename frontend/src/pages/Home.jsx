@@ -3,7 +3,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import { MOCK, soloApi } from "../api/client";
 import GameBoard, { BoardSkeleton } from "../components/GameBoard";
 import { CalendarIcon, TargetIcon, UsersIcon } from "../components/Icons";
-import { DIFFICULTIES, isCategory, loadRecent, loadSettings, saveSettings } from "../lib/constants";
+import { isCategory, isVoiceTier, loadRecent, loadSettings, saveSettings, tiersFor } from "../lib/constants";
 import { loadStats, recordResult } from "../lib/stats";
 
 const CURRENT_KEY = "ayalguu.current";
@@ -52,11 +52,18 @@ export default function Home() {
     if (!sessionId) startNew({ ...settings, category });
   }, [sessionId, settings, category, startNew]);
 
-  // Ангилал солигдвол хадгалаад шинэ дуу татна
+  // Ангилал солигдвол хадгалаад шинэ дуу татна.
+  // "Шинэ хоолой" нь зөвхөн монгол дуунд байдаг тул өөр ангилал руу шилжихэд
+  // амархан түвшин рүү буцаана.
   useEffect(() => {
     if (prevCat.current === category) return;
     prevCat.current = category;
-    const next = { ...loadSettings(), category };
+    const saved = loadSettings();
+    const next = {
+      ...saved,
+      category,
+      difficulty: category !== "mongol" && isVoiceTier(saved.difficulty) ? "easy" : saved.difficulty,
+    };
     setSettings(next);
     saveSettings(next);
     startNew(next);
@@ -86,7 +93,7 @@ export default function Home() {
     <div className="home">
       <section className="game-stack">
         <div className="stage-in tier-tabs" role="tablist" style={{ "--i": 0 }}>
-          {DIFFICULTIES.map((d) => {
+          {tiersFor(category).map((d) => {
             const on = settings.difficulty === d.key;
             return (
               <button
