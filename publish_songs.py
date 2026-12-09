@@ -2,9 +2,11 @@
 
 Амьд сайт (Render) руу дуу гаргах алхмыг нэг тушаал болгоно.
 
-    python publish_songs.py --dry-run          # юу нэмэгдэхийг харна
-    python publish_songs.py --limit 10         # 10 дуу нэмж commit хийнэ
-    python publish_songs.py --limit 10 --push  # commit хийгээд push хүртэл
+    python publish_songs.py --dry-run             # юу нэмэгдэхийг харна
+    python publish_songs.py --limit 10            # 10 дуу нэмж commit хийнэ
+    python publish_songs.py --limit 10 --push     # commit хийгээд push хүртэл
+    python publish_songs.py --category korean     # зөвхөн солонгос дуу
+    python publish_songs.py --newest --limit 7    # хамгийн сүүлд нэмсэн 7 дуу
 """
 import argparse
 import os
@@ -26,6 +28,8 @@ def git(*args, check=True):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=None, help="Энэ удаад хэдэн дуу нэмэх")
+    ap.add_argument("--category", default=None, help="Зөвхөн энэ ангиллын дуу: mongol / foreign / korean")
+    ap.add_argument("--newest", action="store_true", help="Хуучнаас нь биш, сүүлд нэмсэн дуунаас нь эхлэх")
     ap.add_argument("--push", action="store_true", help="commit хийгээд GitHub руу push хийнэ")
     ap.add_argument("--dry-run", action="store_true", help="Юу ч өөрчлөхгүй, зөвхөн харуулна")
     opts = ap.parse_args()
@@ -40,8 +44,11 @@ def main():
     from songs.models import Song
 
     tracked = set(git("ls-files", "backend/media/songs").splitlines())
+    songs = Song.objects.order_by("-id" if opts.newest else "id")
+    if opts.category:
+        songs = songs.filter(category=opts.category)
     pending = []
-    for s in Song.objects.order_by("id"):
+    for s in songs:
         if not s.audio_file:
             continue
         p = Path(s.audio_file.path)
@@ -50,7 +57,8 @@ def main():
             pending.append((s, rel, p.stat().st_size))
 
     if not pending:
-        print("Нэмэх шинэ дуу алга — бүгд аль хэдийн repo-д байна.")
+        where = f" ({opts.category} ангилалд)" if opts.category else ""
+        print(f"Нэмэх шинэ дуу алга{where} — бүгд аль хэдийн repo-д байна.")
         return
 
     batch = pending[: opts.limit] if opts.limit else pending
