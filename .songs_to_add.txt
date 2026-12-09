@@ -1,0 +1,10 @@
+backend/media/songs/Bayartsengel ft Ulaantsetseg - Hairiin duu.mp3
+backend/media/songs/D SIDE - Hairiig gantshan chamaas.mp3
+backend/media/songs/Gangaa - 3AM IN MY SOUL.mp3
+backend/media/songs/NMN - Amarhan.mp3
+backend/media/songs/Becca - Chinii l Umnu.mp3
+backend/media/songs/Gangaa - Destiny.mp3
+backend/media/songs/Gangaa ft. Sai - 5AM IN MY SOUL.mp3
+backend/media/songs/Gangbay - 5 Sariin Boroo.mp3
+backend/media/songs/L Boldbaatar - Itgel yum shuu.mp3
+backend/media/songs/MC Collection ft. Jargalan - Amar baina uu.mp3
