@@ -17,5 +17,5 @@ class SongAdmin(admin.ModelAdmin):
 
     @admin.display(description="Үг уншсан", boolean=True)
     def lyrics_ok(self, obj):
-        """'Шинэ хоолой' горимд бэлэн эсэх (үг бичигдсэн + уншлага үүссэн)."""
+        """'Хоолой' горимд бэлэн эсэх (үг бичигдсэн + уншлага үүссэн)."""
         return bool(obj.lyrics) and obj.has_lyrics_audio

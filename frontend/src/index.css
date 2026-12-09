@@ -511,7 +511,7 @@ input:disabled { opacity: 0.5; }
 }
 
 
-/* --- "Шинэ хоолой" горим: уншиж буй дууны үг --- */
+/* --- "Хоолой" горим: уншиж буй дууны үг --- */
 .lyrics-panel {
   display: flex;
   flex-direction: column;

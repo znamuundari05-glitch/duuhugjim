@@ -60,7 +60,7 @@ def main():
         if p.is_file() and rel not in tracked:
             pending.append((s, rel, p.stat().st_size))
 
-    # "Шинэ хоолой" горимын уншлагууд — дууны файлаас тусдаа, хэмжээ нь бага
+    # "Хоолой" горимын уншлагууд — дууны файлаас тусдаа, хэмжээ нь бага
     lyrics_pending = []
     for s in Song.objects.exclude(lyrics_audio="").order_by("id"):
         p = Path(s.lyrics_audio.path)
@@ -79,7 +79,7 @@ def main():
     for s, rel, sz in batch:
         print(f"  {s.category:7} {s.difficulty:11} {sz/1048576:5.1f} MB  {s.artist} - {s.title}")
     if lyrics_pending:
-        print(f"\n  + {len(lyrics_pending)} уншлага (Шинэ хоолой)")
+        print(f"\n  + {len(lyrics_pending)} уншлага (Хоолой)")
 
     if opts.dry_run:
         print("\nТуршилт (--dry-run): юу ч өөрчлөөгүй.")
@@ -96,7 +96,7 @@ def main():
     if batch:
         message = f"Дуу нэмэв: {len(batch)} ({', '.join(cats)})"
     else:
-        message = f"Уншлага нэмэв: {len(lyrics_pending)} (Шинэ хоолой)"
+        message = f"Уншлага нэмэв: {len(lyrics_pending)} (Хоолой)"
     git("commit", "-m", message)
     print(f"\ncommit хийгдлээ — {len(batch)} дуу, {len(lyrics_pending)} уншлага.")
 

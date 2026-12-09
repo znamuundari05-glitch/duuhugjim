@@ -64,7 +64,7 @@ class Command(BaseCommand):
             key = (fields.get("artist", "").strip().casefold(), fields.get("title", "").strip().casefold())
             if key in existing:
                 # Байгаа дуунд ЗӨВХӨН хоосон талбарыг нөхнө (засварыг дарж бичихгүй).
-                # "Шинэ хоолой"-н үг нь байгаа дуун дээр нэмэгддэг тул энэ хэрэгтэй.
+                # "Хоолой"-н үг нь байгаа дуун дээр нэмэгддэг тул энэ хэрэгтэй.
                 filled += self._fill_blanks(by_key.get(key), fields, opts["dry_run"])
                 continue
             existing.add(key)

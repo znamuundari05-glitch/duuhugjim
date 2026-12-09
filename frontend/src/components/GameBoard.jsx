@@ -91,7 +91,7 @@ export default function GameBoard({ sessionId, initialSession, switching, onNext
     if (picked) send(() => soloApi.guess(session.id, picked.id));
   };
 
-  // "Шинэ хоолой" горим: долгионы оронд уншиж буй үг нь харагдана
+  // "Хоолой" горим: долгионы оронд уншиж буй үг нь харагдана
   const voiceMode = (session.lyrics?.length ?? 0) > 0;
   // Уншлага явж байхад мөрүүд дараалан тодорно (хугацаагаар нь тэнцүү хуваана)
   const lyricsCount = session.lyrics?.length ?? 0;
@@ -131,7 +131,7 @@ export default function GameBoard({ sessionId, initialSession, switching, onNext
         </div>
       )}
 
-      {/* "Шинэ хоолой": уншиж буй үг нь зэрэг гарч ирнэ */}
+      {/* "Хоолой": уншиж буй үг нь зэрэг гарч ирнэ */}
       {voiceMode && (
         <div className="stage-in lyrics-panel" style={{ "--i": 3 }}>
           <span className="section-label">Дууны үг</span>

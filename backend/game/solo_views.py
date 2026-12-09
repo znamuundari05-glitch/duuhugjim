@@ -119,7 +119,7 @@ def start(request):
         # Хоолойн горим: зөвхөн монгол дуу, амархан түвшнээс, үг нь бичигдсэн нь
         if category != Song.Category.MONGOL:
             return Response(
-                {"detail": "Шинэ хоолой горим зөвхөн Монгол дуунд ажиллана"}, status=status.HTTP_400_BAD_REQUEST
+                {"detail": "Хоолой горим зөвхөн Монгол дуунд ажиллана"}, status=status.HTTP_400_BAD_REQUEST
             )
         songs = Song.objects.filter(
             category=Song.Category.MONGOL, difficulty=Song.Difficulty.EASY
