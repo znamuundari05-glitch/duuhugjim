@@ -1,0 +1,151 @@
+"""Ганцаарчилсан горим: дууны хэсэг сонсоод 5 оролдлогоор таана."""
+import mimetypes
+from datetime import timedelta
+
+from django.db.models import Count, Q, Sum
+from django.http import FileResponse
+from django.shortcuts import get_object_or_404
+from django.utils import timezone
+from rest_framework import permissions, status
+from rest_framework.decorators import api_view, permission_classes
+from rest_framework.response import Response
+
+from songs.models import Song
+
+from .logic import CLIP_DURATIONS, solo_points
+from .models import GameSession
+
+
+def session_data(session):
+    data = {
+        "id": str(session.id),
+        "difficulty": session.difficulty,
+        "category": session.category,
+        "popular_only": session.popular_only,
+        "from_start": session.from_start,
+        "clip_start": session.clip_start,
+        "durations": CLIP_DURATIONS,
+        "max_attempts": len(CLIP_DURATIONS),
+        "history": session.history,
+        "status": session.status,
+        "points": session.points,
+    }
+    if session.status != GameSession.Status.PLAYING:
+        song = session.song
+        data["answer"] = {
+            "id": song.id,
+            "title": song.title,
+            "artist": song.artist,
+            "year": song.year,
+            "cover": song.cover.url if song.cover else None,
+        }
+    return data
+
+
+@api_view(["POST"])
+@permission_classes([permissions.AllowAny])
+def start(request):
+    difficulty = request.data.get("difficulty", "easy")
+    if difficulty not in Song.Difficulty.values:
+        return Response({"detail": "Буруу түвшин"}, status=status.HTTP_400_BAD_REQUEST)
+    category = request.data.get("category", Song.Category.MONGOL)
+    if category not in Song.Category.values:
+        return Response({"detail": "Буруу ангилал"}, status=status.HTTP_400_BAD_REQUEST)
+    popular_only = bool(request.data.get("popular_only", False))
+    from_start = bool(request.data.get("from_start", True))
+
+    songs = Song.objects.filter(difficulty=difficulty, category=category)
+    if popular_only:
+        songs = songs.filter(is_popular=True)
+    # Саяхан тоглосон дуунуудыг давтахгүй байхыг хичээнэ
+    recent = request.data.get("exclude", [])
+    song = songs.exclude(id__in=recent).order_by("?").first() or songs.order_by("?").first()
+    if song is None:
+        label = dict(Song.Category.choices)[category]
+        return Response(
+            {"detail": f"{label} ангилалд энэ түвшний дуу алга байна"}, status=status.HTTP_404_NOT_FOUND
+        )
+
+    user = request.user if request.user.is_authenticated else None
+    session = GameSession.objects.create(
+        user=user,
+        song=song,
+        difficulty=difficulty,
+        category=category,
+        popular_only=popular_only,
+        from_start=from_start,
+    )
+    return Response(session_data(session), status=status.HTTP_201_CREATED)
+
+
+@api_view(["GET"])
+@permission_classes([permissions.AllowAny])
+def detail(request, session_id):
+    return Response(session_data(get_object_or_404(GameSession, id=session_id)))
+
+
+@api_view(["GET"])
+@permission_classes([permissions.AllowAny])
+def audio(request, session_id):
+    """Файлын нэрээр хариу ил гарахгүйн тулд аудиог session-ээр дамжуулна."""
+    session = get_object_or_404(GameSession.objects.select_related("song"), id=session_id)
+    content_type = mimetypes.guess_type(session.song.audio_file.name)[0] or "audio/mpeg"
+    return FileResponse(session.song.audio_file.open("rb"), content_type=content_type)
+
+
+@api_view(["POST"])
+@permission_classes([permissions.AllowAny])
+def guess(request, session_id):
+    session = get_object_or_404(GameSession.objects.select_related("song"), id=session_id)
+    if session.status != GameSession.Status.PLAYING:
+        return Response(session_data(session))
+
+    attempt = session.attempts_used
+    if request.data.get("skip"):
+        session.history.append({"type": "skip"})
+    else:
+        song_id = request.data.get("song_id")
+        picked = Song.objects.filter(id=song_id).first()
+        if picked is None:
+            return Response({"detail": "Жагсаалтаас дуугаа сонгоно уу"}, status=status.HTTP_400_BAD_REQUEST)
+        # Ижил нэртэй, ижил дуучны өөр бичлэгийг ч зөвд тооцно
+        correct = picked.id == session.song_id or (
+            picked.title.lower() == session.song.title.lower() and picked.artist.lower() == session.song.artist.lower()
+        )
+        session.history.append({"type": "guess", "text": str(picked), "correct": correct})
+        if correct:
+            session.status = GameSession.Status.WON
+            session.points = solo_points(attempt, session.difficulty)
+
+    if session.status == GameSession.Status.PLAYING and session.attempts_used >= len(CLIP_DURATIONS):
+        session.status = GameSession.Status.LOST
+    if session.status != GameSession.Status.PLAYING:
+        session.finished_at = timezone.now()
+    session.save()
+    return Response(session_data(session))
+
+
+@api_view(["GET"])
+@permission_classes([permissions.AllowAny])
+def leaderboard(request):
+    period = request.query_params.get("period", "all")
+    difficulty = request.query_params.get("difficulty")
+
+    qs = GameSession.objects.filter(user__isnull=False).exclude(status=GameSession.Status.PLAYING)
+    if period == "today":
+        start_of_day = timezone.localtime().replace(hour=0, minute=0, second=0, microsecond=0)
+        qs = qs.filter(finished_at__gte=start_of_day)
+    elif period == "week":
+        qs = qs.filter(finished_at__gte=timezone.now() - timedelta(days=7))
+    if difficulty in Song.Difficulty.values:
+        qs = qs.filter(difficulty=difficulty)
+
+    rows = (
+        qs.values("user__username")
+        .annotate(score=Sum("points"), games=Count("id"), wins=Count("id", filter=Q(status=GameSession.Status.WON)))
+        .order_by("-score")[:50]
+    )
+    return Response([
+        {"username": r["user__username"], "score": r["score"], "games": r["games"], "wins": r["wins"]}
+        for r in rows
+    ])

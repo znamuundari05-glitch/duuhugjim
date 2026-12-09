@@ -1,5 +1,13 @@
 from django.contrib import admin
 
+<<<<<<< HEAD
+from .models import Guess, Player, Room, Round
+
+admin.site.register(Room)
+admin.site.register(Player)
+admin.site.register(Round)
+admin.site.register(Guess)
+=======
 from .models import Category, GameRound, GameSession, Song
 
 
@@ -26,3 +34,4 @@ class GameRoundInline(admin.TabularInline):
 class GameSessionAdmin(admin.ModelAdmin):
     list_display = ["player_name", "category", "score", "is_finished", "created_at"]
     inlines = [GameRoundInline]
+>>>>>>> d937215b7c3a928e47dd133288b053383aabd62b

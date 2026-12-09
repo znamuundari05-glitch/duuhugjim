@@ -6,7 +6,10 @@ import sys
 def main():
     os.environ.setdefault("DJANGO_SETTINGS_MODULE", "config.settings")
     from django.core.management import execute_from_command_line
+<<<<<<< HEAD
+=======
 
+>>>>>>> d937215b7c3a928e47dd133288b053383aabd62b
     execute_from_command_line(sys.argv)
 
 

@@ -1,0 +1,2071 @@
+[
+{
+  "model": "auth.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$YRFJt2ePSKLQI5zUBbywXL$TnVedT58MJxusCvTO4EfQlDY6Zi14FIIcyQ3VCP0rSc=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "nomuk",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-06T06:52:46.140Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 5,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$kl5NnHZ2ggmBS7p8ocfVaA$VMQ2m334FPgxNlDwKrB9qhtoFW3aiZIKS/5yzclRAc0=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "nomunaa",
+    "first_name": "",
+    "last_name": "",
+    "email": "z.namuundari05@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-07T14:47:31.328Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 6,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$n3UhcVEObIDibROjAH8bEF$z6LlHSKFcG94q26iWpPupUCyzsJjznB+OJGjrlOk3rw=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "ariuk",
+    "first_name": "",
+    "last_name": "",
+    "email": "ariuka629@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-07T15:26:21.570Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 7,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$arqolAbzojMp9vItJmVr4U$4/1hYkbZ2nU2j0l679FLWf0arqJAxFMhZo6krLIEcbc=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "azana",
+    "first_name": "",
+    "last_name": "",
+    "email": "azaanaa.0411@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-08T06:47:35.379Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "authtoken.token",
+  "pk": "126cd2f49aeccc7b8e5b9838012f7679b14daa00",
+  "fields": {
+    "user": 5,
+    "created": "2026-10-07T15:11:04.224Z"
+  }
+},
+{
+  "model": "authtoken.token",
+  "pk": "4b41ebfae4652b29c6444c5913e75247aa1750c1",
+  "fields": {
+    "user": 7,
+    "created": "2026-10-08T06:48:23.635Z"
+  }
+},
+{
+  "model": "authtoken.token",
+  "pk": "5f4c0576c633d15b132e915bbcc649b47ded386a",
+  "fields": {
+    "user": 6,
+    "created": "2026-10-07T15:26:47.411Z"
+  }
+},
+{
+  "model": "authtoken.token",
+  "pk": "def112a3f4329de03bbf76feb07f260e7e8d765f",
+  "fields": {
+    "user": 3,
+    "created": "2026-10-06T06:52:47.072Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 1,
+  "fields": {
+    "title": "Талын салхи",
+    "artist": "Демо хамтлаг",
+    "genre": "Демо",
+    "year": 2000,
+    "audio_file": "songs/demo_1.wav",
+    "cover": "",
+    "clip_start": 5,
+    "difficulty": "easy",
+    "is_popular": true,
+    "created_at": "2026-10-06T06:43:18.983Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 2,
+  "fields": {
+    "title": "Хөх тэнгэр",
+    "artist": "Туршилт дуучин",
+    "genre": "Демо",
+    "year": 2001,
+    "audio_file": "songs/demo_2.wav",
+    "cover": "",
+    "clip_start": 5,
+    "difficulty": "easy",
+    "is_popular": true,
+    "created_at": "2026-10-06T06:43:19.523Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 3,
+  "fields": {
+    "title": "Аавын нутаг",
+    "artist": "Демо хамтлаг",
+    "genre": "Демо",
+    "year": 2002,
+    "audio_file": "songs/demo_3.wav",
+    "cover": "",
+    "clip_start": 5,
+    "difficulty": "easy",
+    "is_popular": false,
+    "created_at": "2026-10-06T06:43:20.015Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 4,
+  "fields": {
+    "title": "Шөнийн хот",
+    "artist": "Сорил",
+    "genre": "Демо",
+    "year": 2003,
+    "audio_file": "songs/demo_4.wav",
+    "cover": "",
+    "clip_start": 5,
+    "difficulty": "medium",
+    "is_popular": true,
+    "created_at": "2026-10-06T06:43:20.515Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 5,
+  "fields": {
+    "title": "Хаврын бороо",
+    "artist": "Туршилт дуучин",
+    "genre": "Демо",
+    "year": 2004,
+    "audio_file": "songs/demo_5.wav",
+    "cover": "",
+    "clip_start": 5,
+    "difficulty": "medium",
+    "is_popular": false,
+    "created_at": "2026-10-06T06:43:21.010Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 6,
+  "fields": {
+    "title": "Мөрөөдөл",
+    "artist": "Сорил",
+    "genre": "Демо",
+    "year": 2005,
+    "audio_file": "songs/demo_6.wav",
+    "cover": "",
+    "clip_start": 5,
+    "difficulty": "medium",
+    "is_popular": false,
+    "created_at": "2026-10-06T06:43:21.504Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 7,
+  "fields": {
+    "title": "Алтан намар",
+    "artist": "Хуурын чуулга",
+    "genre": "Демо",
+    "year": 2006,
+    "audio_file": "songs/demo_7.wav",
+    "cover": "",
+    "clip_start": 5,
+    "difficulty": "hard",
+    "is_popular": true,
+    "created_at": "2026-10-06T06:43:22.040Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 8,
+  "fields": {
+    "title": "Уулын цуурай",
+    "artist": "Хуурын чуулга",
+    "genre": "Демо",
+    "year": 2007,
+    "audio_file": "songs/demo_8.wav",
+    "cover": "",
+    "clip_start": 5,
+    "difficulty": "hard",
+    "is_popular": false,
+    "created_at": "2026-10-06T06:43:22.510Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 9,
+  "fields": {
+    "title": "Хязгааргүй",
+    "artist": "Сорил",
+    "genre": "Демо",
+    "year": 2008,
+    "audio_file": "songs/demo_9.wav",
+    "cover": "",
+    "clip_start": 5,
+    "difficulty": "expert",
+    "is_popular": false,
+    "created_at": "2026-10-06T06:43:23.025Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 10,
+  "fields": {
+    "title": "Нүүдэлчин",
+    "artist": "Демо хамтлаг",
+    "genre": "Демо",
+    "year": 2009,
+    "audio_file": "songs/demo_10.wav",
+    "cover": "",
+    "clip_start": 5,
+    "difficulty": "expert",
+    "is_popular": false,
+    "created_at": "2026-10-06T06:43:23.513Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 11,
+  "fields": {
+    "title": "Мартагдсан ая",
+    "artist": "Нууцлаг",
+    "genre": "Демо",
+    "year": 2010,
+    "audio_file": "songs/demo_11.wav",
+    "cover": "",
+    "clip_start": 5,
+    "difficulty": "impossible",
+    "is_popular": false,
+    "created_at": "2026-10-06T06:43:24.017Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 12,
+  "fields": {
+    "title": "Сүүлчийн од",
+    "artist": "Нууцлаг",
+    "genre": "Демо",
+    "year": 2011,
+    "audio_file": "songs/demo_12.wav",
+    "cover": "",
+    "clip_start": 5,
+    "difficulty": "impossible",
+    "is_popular": false,
+    "created_at": "2026-10-06T06:43:24.481Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 17,
+  "fields": {
+    "title": "Hairiin duu",
+    "artist": "Bayartsengel ft Ulaantsetseg",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Bayartsengel ft Ulaantsetseg - Hairiin duu.mp3",
+    "cover": "",
+    "clip_start": 70,
+    "difficulty": "easy",
+    "is_popular": true,
+    "created_at": "2026-10-28T13:04:32.932Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 18,
+  "fields": {
+    "title": "Hairiig gantshan chamaas",
+    "artist": "D SIDE",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/D SIDE - Hairiig gantshan chamaas.mp3",
+    "cover": "",
+    "clip_start": 71,
+    "difficulty": "easy",
+    "is_popular": true,
+    "created_at": "2026-10-28T13:04:32.937Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 19,
+  "fields": {
+    "title": "3AM IN MY SOUL",
+    "artist": "Gangaa",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/Gangaa - 3AM IN MY SOUL.mp3",
+    "cover": "",
+    "clip_start": 66,
+    "difficulty": "easy",
+    "is_popular": true,
+    "created_at": "2026-10-28T13:04:32.939Z"
+  }
+},
+{
+  "model": "songs.song",
+  "pk": 20,
+  "fields": {
+    "title": "Amarhan",
+    "artist": "NMN",
+    "genre": "",
+    "year": null,
+    "audio_file": "songs/NMN - Amarhan.mp3",
+    "cover": "",
+    "clip_start": 64,
+    "difficulty": "easy",
+    "is_popular": true,
+    "created_at": "2026-10-28T13:04:32.942Z"
+  }
+},
+{
+  "model": "game.room",
+  "pk": 1,
+  "fields": {
+    "code": "DOVR4X",
+    "host": 3,
+    "status": "playing",
+    "total_rounds": 5,
+    "round_seconds": 30,
+    "current_round": 1,
+    "created_at": "2026-10-06T13:32:01.043Z"
+  }
+},
+{
+  "model": "game.player",
+  "pk": 1,
+  "fields": {
+    "room": 1,
+    "user": 3,
+    "score": 0,
+    "joined_at": "2026-10-06T13:32:01.081Z"
+  }
+},
+{
+  "model": "game.round",
+  "pk": 1,
+  "fields": {
+    "room": 1,
+    "number": 1,
+    "song": 6,
+    "started_at": "2026-10-06T13:32:03.028Z"
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "00b8fcbd-cc96-4c38-a986-01f390c2aba3",
+  "fields": {
+    "user": 3,
+    "song": 3,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T06:59:53.880Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "028930bf-c842-4f87-accb-547e22a6d2f7",
+  "fields": {
+    "user": null,
+    "song": 11,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T11:11:11.065Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "04ab57f0-0fab-41ec-a94f-912291504e02",
+  "fields": {
+    "user": 5,
+    "song": 12,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:12:58.928Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "04c67383-67cd-47d1-a82d-109340653f81",
+  "fields": {
+    "user": null,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": true,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T11:13:45.146Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "067f0888-e5d3-4b8d-843b-3a90b41533b0",
+  "fields": {
+    "user": null,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T07:13:07.993Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "07b88710-e903-4ad2-a0a2-c365b17c7446",
+  "fields": {
+    "user": 5,
+    "song": 8,
+    "difficulty": "hard",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:12:57.071Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "08bf6054-3ba3-4a92-b2ca-7b3341908b1b",
+  "fields": {
+    "user": 3,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T13:32:40.563Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "094a25f5-6b35-4516-bc12-265170c6645d",
+  "fields": {
+    "user": null,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": true,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T11:16:08.766Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "09c8dae3-c557-4757-90cf-175e50cce297",
+  "fields": {
+    "user": 3,
+    "song": 10,
+    "difficulty": "expert",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T13:32:38.660Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "0f200812-4921-4a85-9a5b-649031050ded",
+  "fields": {
+    "user": 3,
+    "song": 12,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": true,
+    "status": "lost",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-06T06:53:03.509Z",
+    "finished_at": "2026-10-06T06:54:07.132Z"
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "1a66cd51-de4a-4c4c-aa47-8bf9322b592b",
+  "fields": {
+    "user": 3,
+    "song": 2,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T06:58:05.547Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "241f63a0-5f65-42cf-b089-4638c28c7ea2",
+  "fields": {
+    "user": 6,
+    "song": 8,
+    "difficulty": "hard",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:14:37.790Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "24c74939-bd9c-4943-a402-53e6c6940700",
+  "fields": {
+    "user": 5,
+    "song": 12,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:12:46.179Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "25bd82fb-b265-44e7-8fe4-9f488f6ecb49",
+  "fields": {
+    "user": 6,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:25:41.004Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "25f78a24-f15f-480b-961f-8250b0d78f2f",
+  "fields": {
+    "user": 7,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T08:14:02.596Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "2648ef22-c6a4-4acb-aa80-c61560a2e059",
+  "fields": {
+    "user": 6,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T03:39:16.368Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "26f67178-c8a2-48e1-92a5-f60a4fd5129a",
+  "fields": {
+    "user": null,
+    "song": 6,
+    "difficulty": "medium",
+    "popular_only": false,
+    "from_start": false,
+    "status": "lost",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-06T06:47:30.412Z",
+    "finished_at": "2026-10-06T06:47:30.576Z"
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "2991c221-6e3a-44d8-88f8-97ea715b6511",
+  "fields": {
+    "user": 5,
+    "song": 9,
+    "difficulty": "expert",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:12:43.232Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "2d7747c8-42c1-4f78-b446-4b291451a445",
+  "fields": {
+    "user": 5,
+    "song": 9,
+    "difficulty": "expert",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-07T15:13:39.884Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "36edc8a3-854d-495d-8d1f-8ae4563fdc8c",
+  "fields": {
+    "user": null,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T13:10:10.803Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "38070b72-f01a-4cb3-8474-2cf4578c7044",
+  "fields": {
+    "user": 3,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T13:32:41.964Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "38be8e97-6f35-4af1-8d07-ebe919a55fa2",
+  "fields": {
+    "user": 6,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:25:42.453Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "4018a62d-acc0-474e-97a4-b329a549ec83",
+  "fields": {
+    "user": null,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T07:13:08.868Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "41ab0bbb-5cda-4d31-8848-2cd3fa382b08",
+  "fields": {
+    "user": 6,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:25:39.382Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "43b0d3a0-7c31-4d0d-bae9-31e7b015039c",
+  "fields": {
+    "user": 3,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T07:00:02.547Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "45e87573-80ab-4973-942a-52dc4227bb6b",
+  "fields": {
+    "user": null,
+    "song": 3,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-07T11:10:22.656Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "4764b597-7f57-45d5-baa0-96a924468023",
+  "fields": {
+    "user": 5,
+    "song": 11,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-07T15:13:25.993Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "484e5bdc-f668-4d5c-92da-b1d65405be5c",
+  "fields": {
+    "user": null,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T07:01:24.140Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "4cd7afea-c41b-41eb-a70d-099215332f6c",
+  "fields": {
+    "user": 5,
+    "song": 3,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:12:55.385Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "4fa97b25-205e-45e6-91a8-4fa64f9ef303",
+  "fields": {
+    "user": null,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T07:01:23.482Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "4fde8336-bc01-4a4c-985d-cc8093781c03",
+  "fields": {
+    "user": 6,
+    "song": 6,
+    "difficulty": "medium",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:16:17.452Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "502872d4-ecf8-4384-8db4-da613b9c3ecd",
+  "fields": {
+    "user": 5,
+    "song": 10,
+    "difficulty": "expert",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:12:59.876Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "582b4fc9-f08c-4372-b387-a44a3a5a1ecf",
+  "fields": {
+    "user": null,
+    "song": 3,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "lost",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-07T11:10:35.354Z",
+    "finished_at": "2026-10-07T11:10:35.441Z"
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "5acd6754-943f-49e7-bdbd-7d32aba42913",
+  "fields": {
+    "user": 5,
+    "song": 9,
+    "difficulty": "expert",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:12:58.119Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "5fd1c758-a473-4961-a0c9-65603a3c427f",
+  "fields": {
+    "user": 6,
+    "song": 2,
+    "difficulty": "easy",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T03:37:59.962Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "60621012-ea3a-442e-aa9a-cefb99791f69",
+  "fields": {
+    "user": 7,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T08:14:01.148Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "60a2ade9-d379-4b9f-9801-f8b3559caa51",
+  "fields": {
+    "user": null,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T13:10:12.722Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "61fdcabb-ced7-4765-845c-523c8ad04457",
+  "fields": {
+    "user": null,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": true,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T11:16:02.711Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "62e79b88-3879-4a56-a1cc-00d0dfb43083",
+  "fields": {
+    "user": null,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": true,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T11:16:10.580Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "646be476-938a-45af-81f3-379d2f917a88",
+  "fields": {
+    "user": 6,
+    "song": 2,
+    "difficulty": "easy",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:16:19.376Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "64c77365-5807-4800-be6c-82fb1485ffc2",
+  "fields": {
+    "user": null,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T13:10:59.846Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "66dc9879-7832-48e7-8f55-7122d3062a85",
+  "fields": {
+    "user": null,
+    "song": 2,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T03:37:59.929Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "674978d5-0347-4661-b49d-952ac71001a6",
+  "fields": {
+    "user": 3,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "text": "Хуурын чуулга - Алтан намар",
+        "type": "guess",
+        "correct": false
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-06T06:54:46.525Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "67f8bcb1-dade-4691-ba4d-5031e739e5d0",
+  "fields": {
+    "user": null,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-08T07:01:26.682Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "686feefa-cf8a-49eb-963b-4169408d3f26",
+  "fields": {
+    "user": 3,
+    "song": 9,
+    "difficulty": "expert",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T07:00:04.893Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "6acbe9d5-a15c-4f6c-93b1-102d31d2d59f",
+  "fields": {
+    "user": null,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T11:10:59.688Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "6f4d681b-974b-429d-99e4-7a036cba69ef",
+  "fields": {
+    "user": 6,
+    "song": 3,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:16:17.985Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "706aa63f-421b-43d4-ac89-20d1830daa71",
+  "fields": {
+    "user": null,
+    "song": 11,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-07T11:08:58.091Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "718835dc-f2fc-48bc-a84c-51f2d0868843",
+  "fields": {
+    "user": 6,
+    "song": 12,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-08T02:15:34.447Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "7370524e-17de-480d-97fe-504085376436",
+  "fields": {
+    "user": null,
+    "song": 12,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T07:13:14.647Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "763fc669-7fed-4a28-984e-20660cf47e4a",
+  "fields": {
+    "user": 7,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T07:20:55.212Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "769df628-8ba4-476c-853b-52df5fbbef8e",
+  "fields": {
+    "user": 7,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T07:20:37.410Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "788f6a14-33e1-4b80-900a-212a31e00046",
+  "fields": {
+    "user": null,
+    "song": 8,
+    "difficulty": "hard",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T11:11:09.425Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "7b29e583-a5c0-4afb-af93-adf0ec63c1da",
+  "fields": {
+    "user": 3,
+    "song": 12,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-06T13:32:54.475Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "7c6663fe-2834-42f3-aa0c-cb6a44ca83cc",
+  "fields": {
+    "user": 6,
+    "song": 2,
+    "difficulty": "easy",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T03:44:52.712Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "80456dbf-36a2-4a8e-8417-923e66e07e49",
+  "fields": {
+    "user": null,
+    "song": 3,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T13:10:37.780Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "81c19e91-a36c-451e-ab7a-cc16e394e254",
+  "fields": {
+    "user": null,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T14:46:29.198Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "826c1730-9f7d-426a-a2a9-0210eb02b5ef",
+  "fields": {
+    "user": null,
+    "song": 3,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T13:10:52.311Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "93e83e8b-1d66-4d54-a546-5beb19357379",
+  "fields": {
+    "user": 6,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:25:43.753Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "95e5ef05-4f67-4088-bbb3-f44a34f743d8",
+  "fields": {
+    "user": null,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-28T12:10:24.913Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "96aa0a97-c9fc-44f0-824a-469bbafda4c6",
+  "fields": {
+    "user": 3,
+    "song": 2,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T13:32:42.921Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "98f4560d-2f7c-4ac2-8a79-3acbd1b4617e",
+  "fields": {
+    "user": 5,
+    "song": 11,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:13:00.623Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "9904dd60-12e6-4512-bab7-71f6842789b8",
+  "fields": {
+    "user": null,
+    "song": 10,
+    "difficulty": "expert",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T11:11:10.231Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "9a3d23ff-d617-4905-b13a-9f7e86d1251d",
+  "fields": {
+    "user": null,
+    "song": 2,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T11:10:58.905Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "a24547f2-28a8-48cb-8c72-266f5041e6fe",
+  "fields": {
+    "user": 3,
+    "song": 11,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": true,
+    "status": "lost",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-06T06:54:13.944Z",
+    "finished_at": "2026-10-06T06:54:32.249Z"
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "a316c356-a5fa-402b-82c8-c9a4d7c8a2c8",
+  "fields": {
+    "user": 5,
+    "song": 10,
+    "difficulty": "expert",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:12:50.217Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "a40b38d5-e6d2-4dba-a319-db23af9ffdd5",
+  "fields": {
+    "user": 5,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:12:51.181Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "a696f962-3eec-4566-9fec-8f08fdaffa63",
+  "fields": {
+    "user": 7,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T07:20:36.834Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "ae000875-179c-4e09-a94d-c94cae7894a6",
+  "fields": {
+    "user": 7,
+    "song": 2,
+    "difficulty": "easy",
+    "popular_only": true,
+    "from_start": false,
+    "status": "lost",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-28T12:10:30.945Z",
+    "finished_at": "2026-10-28T12:33:13.495Z"
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "b0ec0252-1f0f-4502-9913-dfcb8f88d6fb",
+  "fields": {
+    "user": 5,
+    "song": 10,
+    "difficulty": "expert",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:13:24.865Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "b5b771f0-71f8-4fd8-a071-86f3346862ee",
+  "fields": {
+    "user": 5,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:12:56.300Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "b6b70313-ae97-4657-8abd-599f7be2d68c",
+  "fields": {
+    "user": 6,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T03:38:05.312Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "b7a373ff-5146-4d72-9adf-d02e35f7e9e3",
+  "fields": {
+    "user": 6,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:16:16.896Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "bc18d105-2de5-4a2f-8628-21ad5775dfc4",
+  "fields": {
+    "user": 3,
+    "song": 12,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T07:00:05.654Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "bdf87b97-747f-4087-b649-9d5d91277659",
+  "fields": {
+    "user": null,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": false,
+    "from_start": false,
+    "status": "lost",
+    "history": [
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      },
+      {
+        "type": "skip"
+      }
+    ],
+    "points": 0,
+    "created_at": "2026-10-06T06:47:24.435Z",
+    "finished_at": "2026-10-06T06:47:24.700Z"
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "c762d320-d909-4ee4-a5e0-683ad582c7c0",
+  "fields": {
+    "user": null,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": true,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T11:16:01.851Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "c8273c50-b9b0-4acf-b53f-857a77ed62bf",
+  "fields": {
+    "user": 7,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T07:20:37.942Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "ca695a40-9f5f-43fb-a415-012dbc4d673f",
+  "fields": {
+    "user": null,
+    "song": 2,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T03:37:59.859Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "d386f271-95c4-429d-bea6-31757105df77",
+  "fields": {
+    "user": 7,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T08:14:07.609Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "d59d5c34-062e-4dbe-bf0c-55208f42a97e",
+  "fields": {
+    "user": 5,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T15:12:54.291Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "d917be82-a330-4634-be10-1a0f39c59659",
+  "fields": {
+    "user": 3,
+    "song": 8,
+    "difficulty": "hard",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T07:00:03.100Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "da5f3a43-9da3-46e7-90c7-fa559d9b660d",
+  "fields": {
+    "user": null,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": true,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-07T11:16:12.079Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "dc2789c0-ed51-4a89-b5c7-1704fe261376",
+  "fields": {
+    "user": 6,
+    "song": 9,
+    "difficulty": "expert",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:15:32.948Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "dd1be244-db64-4067-b8b3-1dce062d5830",
+  "fields": {
+    "user": 6,
+    "song": 2,
+    "difficulty": "easy",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T03:38:08.403Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "dd56b8b8-740b-47ba-b77b-bad6b96988e2",
+  "fields": {
+    "user": null,
+    "song": 12,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T06:52:13.920Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "e09b811b-e5f8-4a71-892f-4a702b26a20f",
+  "fields": {
+    "user": 6,
+    "song": 10,
+    "difficulty": "expert",
+    "popular_only": false,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:16:16.128Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "e82758ac-8ee2-4cbf-ae9d-091ba8a26dc0",
+  "fields": {
+    "user": null,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "won",
+    "history": [
+      {
+        "text": "Демо хамтлаг - Аавын нутаг",
+        "type": "guess",
+        "correct": false
+      },
+      {
+        "text": "Демо хамтлаг - Талын салхи",
+        "type": "guess",
+        "correct": true
+      }
+    ],
+    "points": 600,
+    "created_at": "2026-10-07T11:10:35.446Z",
+    "finished_at": "2026-10-07T11:10:35.480Z"
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "f1ecb8a4-8853-4536-b38e-abd538e4f675",
+  "fields": {
+    "user": 6,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:25:11.117Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "f3e7eeae-9b63-448d-a1c2-e68cedd632b4",
+  "fields": {
+    "user": 6,
+    "song": 7,
+    "difficulty": "hard",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:25:33.211Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "f7eecf12-254d-44f5-b08d-c2eb8c48aa1d",
+  "fields": {
+    "user": null,
+    "song": 1,
+    "difficulty": "easy",
+    "popular_only": false,
+    "from_start": true,
+    "status": "won",
+    "history": [
+      {
+        "text": "Демо хамтлаг - Талын салхи",
+        "type": "guess",
+        "correct": true
+      }
+    ],
+    "points": 1000,
+    "created_at": "2026-10-06T06:47:30.604Z",
+    "finished_at": "2026-10-06T06:47:30.681Z"
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "fa024b48-c1cb-4461-b659-30c93ea72877",
+  "fields": {
+    "user": 6,
+    "song": 4,
+    "difficulty": "medium",
+    "popular_only": true,
+    "from_start": false,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-08T02:25:10.491Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": "ff7dfdfc-f97f-4120-993a-329344261de5",
+  "fields": {
+    "user": 3,
+    "song": 11,
+    "difficulty": "impossible",
+    "popular_only": false,
+    "from_start": true,
+    "status": "playing",
+    "history": [],
+    "points": 0,
+    "created_at": "2026-10-06T13:31:28.870Z",
+    "finished_at": null
+  }
+},
+{
+  "model": "game.guess",
+  "pk": 1,
+  "fields": {
+    "round": 1,
+    "player": 1,
+    "text": "medqu",
+    "is_correct": false,
+    "points": 0,
+    "created_at": "2026-10-06T13:32:26.411Z"
+  }
+}
+]
