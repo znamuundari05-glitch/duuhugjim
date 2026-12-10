@@ -185,11 +185,13 @@ EMAIL_USE_TLS = (
 )
 # Timeout байхгүй бол SMTP хаалттай орчинд хүсэлт мөнхөд өлгөөтэй үлддэг.
 EMAIL_TIMEOUT = int(os.environ.get("EMAIL_TIMEOUT", "20"))
-# Оношилгоо: EMAIL_DEBUG=true үед и-мэйл илгээж чадаагүй шалтгааныг (ямар
-# backend, ямар алдаа) API-гийн хариуд буцааж, дэлгэц дээр харуулна. Render
-# дээр shell байхгүй тул алдааг хурдан олоход тусална. Оношлож дууссаны
-# дараа устгаарай.
-EMAIL_DEBUG = os.environ.get("EMAIL_DEBUG", "false").lower() in ("1", "true", "yes")
+# Оношилгоо: и-мэйл илгээж чадаагүй шалтгааныг (ямар backend, ямар алдаа,
+# API-гийн хариу) дэлгэц дээрх мэдэгдэлд хамт харуулна. Render-ийн үнэгүй
+# plan дээр shell байхгүй тул өөрөөр оношлоход хэцүү учраас ОДООГООР
+# АСААЛТТАЙ. И-мэйл явдаг болсны дараа Render > Environment дээр
+# EMAIL_DEBUG=false болгож унтраана уу (эцсийн хэрэглэгчид системийн
+# дотоод алдаа харагдахгүй байх нь зөв).
+EMAIL_DEBUG = os.environ.get("EMAIL_DEBUG", "true").lower() in ("1", "true", "yes")
 
 if RESEND_API_KEY or BREVO_API_KEY:
     _default_backend = "config.email_backends.HttpApiEmailBackend"
@@ -225,6 +227,14 @@ SERVER_EMAIL = DEFAULT_FROM_EMAIL
 # код илгээгдэхийн оронд log руу хэвлэгдэж, хэрэглэгч хэзээ ч баталгаажуулж
 # чадахгүй. Тиймээс эхлэхдээ анхааруулна.
 if not DEBUG:
+    # Deploy log дээр ямар горимоор ажиллаж байгааг харуулна (нууц утга хэвлэхгүй).
+    print(
+        f"И-МЭЙЛ: backend={EMAIL_BACKEND.rsplit('.', 1)[-1]} "
+        f"илгээгч={DEFAULT_FROM_EMAIL} "
+        f"brevo_key={'бий' if BREVO_API_KEY else 'алга'} "
+        f"resend_key={'бий' if RESEND_API_KEY else 'алга'}",
+        file=sys.stderr,
+    )
     if EMAIL_BACKEND.endswith("console.EmailBackend"):
         print(
             "АНХААР: И-мэйлийн тохиргоо хоосон байна — баталгаажуулах код "
