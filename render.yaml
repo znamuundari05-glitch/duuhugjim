@@ -24,9 +24,30 @@ services:
       # Dashboard дээр бөглөнө (sync: false тул repo-д хадгалагдахгүй).
       - key: GITHUB_TOKEN
         sync: false
-      # И-мэйл (баталгаажуулах код илгээх) — Gmail хаяг + App Password.
-      # Хоёуланг нь Render-ийн Dashboard дээр бөглөнө. Бөглөөгүй үед Django
-      # код илгээхийн оронд log дээр хэвлэдэг тул хэрэглэгчид и-мэйл очихгүй.
+      # ---------------------------------------------------- И-мэйл (код илгээх)
+      # ⚠ АНХААР: Render-ийн ҮНЭГҮЙ (free) web service нь гадагш чиглэсэн SMTP
+      # порт (25 / 465 / 587)-ыг хаадаг. Тиймээс Gmail SMTP энд АЖИЛЛАХГҮЙ —
+      # холболт timeout болно. Зөвхөн 443 (HTTPS) нээлттэй.
+      #
+      # Шийдэл: и-мэйлийг HTTPS API-гаар илгээнэ. Доорхоос НЭГИЙГ нь Dashboard >
+      # Environment дээр бөглөнө (sync: false тул repo-д хадгалагдахгүй):
+      #   RESEND_API_KEY   — https://resend.com (сард 3000 и-мэйл үнэгүй)
+      #   BREVO_API_KEY    — https://brevo.com  (өдөрт 300 и-мэйл үнэгүй)
+      # Мөн DEFAULT_FROM_EMAIL-д баталгаажуулсан домэйны хаягаа бичнэ.
+      # Resend дээр домэйн баталгаажуулаагүй бол "Аялгуу <onboarding@resend.dev>"
+      # гэж түр ашиглаж болох ба зөвхөн өөрийн бүртгэлийн хаяг руу очно.
+      - key: RESEND_API_KEY
+        sync: false
+      - key: BREVO_API_KEY
+        sync: false
+      - key: DEFAULT_FROM_EMAIL
+        sync: false
+      # SMTP (зөвхөн ТӨЛБӨРТЭЙ instance дээр ажиллана: Starter+).
+      # Gmail бол EMAIL_HOST_USER=хаяг, EMAIL_HOST_PASSWORD=App Password.
+      - key: EMAIL_HOST
+        sync: false
+      - key: EMAIL_PORT
+        sync: false
       - key: EMAIL_HOST_USER
         sync: false
       - key: EMAIL_HOST_PASSWORD

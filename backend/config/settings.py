@@ -152,34 +152,70 @@ for _stream in (sys.stdout, sys.stderr):
     if hasattr(_stream, "reconfigure"):
         _stream.reconfigure(encoding="utf-8", errors="replace")
 
-# И-мэйл: backend/.env-д Gmail хаяг + App Password байвал жинхэнээр илгээнэ,
-# байхгүй бол backend-ийн терминал дээр хэвлэнэ. Жишээг backend/.env.example-аас харна уу.
-EMAIL_HOST = os.environ.get("EMAIL_HOST", "smtp.gmail.com")
+# ---------------------------------------------------------------- И-мэйл
+# Баталгаажуулах код илгээх 3 горим. Орчны хувьсагчаар автоматаар сонгогдоно:
+#
+#  1) HTTPS API (Resend / Brevo)  — RESEND_API_KEY эсвэл BREVO_API_KEY байвал.
+#     ⚠ Render-ийн ҮНЭГҮЙ (free) plan дээр ЗӨВХӨН ЭНЭ ажиллана: Render free
+#     web service нь гадагш чиглэсэн SMTP порт (25/465/587)-ыг хаасан тул
+#     Gmail SMTP холболт timeout болдог. HTTPS API нь 443 порт ашигладаг.
+#  2) SMTP — EMAIL_HOST_USER + EMAIL_HOST_PASSWORD байвал (локал хөгжүүлэлт,
+#     эсвэл Render-ийн төлбөртэй instance дээр).
+#  3) Console — аль нь ч байхгүй бол код зөвхөн log дээр хэвлэгдэнэ.
+#
+# Бүх утгыг Render > Dashboard > Environment дээр, локал дээр backend/.env-д
+# бичнэ. Жишээг backend/.env.example-аас харна уу.
+RESEND_API_KEY = os.environ.get("RESEND_API_KEY", "").strip()
+BREVO_API_KEY = os.environ.get("BREVO_API_KEY", "").strip()
+
+EMAIL_HOST = os.environ.get("EMAIL_HOST", "smtp.gmail.com").strip()
 EMAIL_PORT = int(os.environ.get("EMAIL_PORT", "587"))
-EMAIL_USE_TLS = True
-EMAIL_HOST_USER = os.environ.get("EMAIL_HOST_USER", "")
-EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD", "").replace(" ", "")
-EMAIL_BACKEND = os.environ.get(
-    "EMAIL_BACKEND",
-    "django.core.mail.backends.smtp.EmailBackend"
-    if EMAIL_HOST_USER and EMAIL_HOST_PASSWORD
-    else "django.core.mail.backends.console.EmailBackend",
+EMAIL_HOST_USER = os.environ.get("EMAIL_HOST_USER", "").strip()
+# Gmail-ийн App Password-ийг "xxxx xxxx xxxx xxxx" хэлбэрээр хуулдаг тул
+# хоосон зайг нь авч хаяна.
+EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD", "").replace(" ", "").strip()
+# 465 бол SSL, бусад тохиолдолд (587) STARTTLS. EMAIL_USE_SSL/TLS-ээр дарж болно.
+_use_ssl_default = "true" if EMAIL_PORT == 465 else "false"
+EMAIL_USE_SSL = os.environ.get("EMAIL_USE_SSL", _use_ssl_default).lower() in ("1", "true", "yes")
+EMAIL_USE_TLS = (
+    os.environ.get("EMAIL_USE_TLS", "false" if EMAIL_USE_SSL else "true").lower() in ("1", "true", "yes")
+    and not EMAIL_USE_SSL
 )
-DEFAULT_FROM_EMAIL = os.environ.get(
-    "DEFAULT_FROM_EMAIL", f"Аялгуу <{EMAIL_HOST_USER}>" if EMAIL_HOST_USER else "Аялгуу <no-reply@ayalguu.mn>"
+# Timeout байхгүй бол SMTP хаалттай орчинд хүсэлт мөнхөд өлгөөтэй үлддэг.
+EMAIL_TIMEOUT = int(os.environ.get("EMAIL_TIMEOUT", "20"))
+
+if RESEND_API_KEY or BREVO_API_KEY:
+    _default_backend = "config.email_backends.HttpApiEmailBackend"
+elif EMAIL_HOST_USER and EMAIL_HOST_PASSWORD:
+    _default_backend = "django.core.mail.backends.smtp.EmailBackend"
+else:
+    _default_backend = "django.core.mail.backends.console.EmailBackend"
+EMAIL_BACKEND = os.environ.get("EMAIL_BACKEND", _default_backend)
+
+DEFAULT_FROM_EMAIL = os.environ.get("DEFAULT_FROM_EMAIL", "").strip() or (
+    f"Аялгуу <{EMAIL_HOST_USER}>" if EMAIL_HOST_USER else "Аялгуу <onboarding@resend.dev>"
 )
+SERVER_EMAIL = DEFAULT_FROM_EMAIL
+
 # Production дээр и-мэйлийн тохиргоо дутуу бол бүртгэл чимээгүйхэн тасардаг:
 # код илгээгдэхийн оронд log руу хэвлэгдэж, хэрэглэгч хэзээ ч баталгаажуулж
 # чадахгүй. Тиймээс эхлэхдээ анхааруулна.
-if not DEBUG and EMAIL_BACKEND.endswith("console.EmailBackend"):
-    import sys
+if not DEBUG:
+    if EMAIL_BACKEND.endswith("console.EmailBackend"):
+        print(
+            "АНХААР: И-мэйлийн тохиргоо хоосон байна — баталгаажуулах код "
+            "ИЛГЭЭГДЭХГҮЙ (зөвхөн log дээр хэвлэгдэнэ). Render > Environment "
+            "дээр RESEND_API_KEY (эсвэл BREVO_API_KEY) бөглөнө үү.",
+            file=sys.stderr,
+        )
+    elif EMAIL_BACKEND.endswith("smtp.EmailBackend"):
+        print(
+            "АНХААР: SMTP горимд байна. Render-ийн ҮНЭГҮЙ plan дээр SMTP порт "
+            "(25/465/587) хаалттай тул код илгээгдэхгүй. RESEND_API_KEY эсвэл "
+            "BREVO_API_KEY ашиглана уу.",
+            file=sys.stderr,
+        )
 
-    print(
-        "АНХААР: EMAIL_HOST_USER / EMAIL_HOST_PASSWORD тохируулаагүй тул "
-        "баталгаажуулах код и-мэйлээр ИЛГЭЭГДЭХГҮЙ (log дээр хэвлэгдэнэ). "
-        "Render-ийн Dashboard > Environment дээр бөглөнө үү.",
-        file=sys.stderr,
-    )
 # Нэг үйлчилгээ дээр frontend+backend хамт явбал CORS огт хэрэггүй.
 # Тусад нь байршуулбал CORS_ALLOWED_ORIGINS орчны хувьсагчид таслалаар жагсаана.
 CORS_ALLOWED_ORIGINS = [o.strip() for o in os.environ.get("CORS_ALLOWED_ORIGINS", "").split(",") if o.strip()] or [

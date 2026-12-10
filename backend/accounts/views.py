@@ -1,3 +1,5 @@
+import logging
+
 from django.conf import settings
 from django.contrib.auth import authenticate
 from django.contrib.auth.models import User
@@ -12,15 +14,29 @@ from .models import CODE_TTL, MAX_ATTEMPTS, EmailVerification
 from .serializers import RegisterSerializer, UserSerializer
 
 
+logger = logging.getLogger(__name__)
+
+
 def send_code(user):
+    """Баталгаажуулах код үүсгээд и-мэйлээр илгээнэ.
+
+    Илгээлт амжилтгүй бол (ж: Render-ийн free plan дээр SMTP порт хаалттай,
+    API түлхүүр буруу г.м) алдааг log-д бичээд False буцаана — ингэснээр
+    хэрэглэгчид 500 алдаа биш, ойлгомжтой мэдэгдэл харагдана.
+    """
     code = EmailVerification.issue(user)
     minutes = int(CODE_TTL.total_seconds() // 60)
-    send_mail(
-        subject="Аялгуу — баталгаажуулах код",
-        message=f"Сайн байна уу, {user.username}!\n\nТаны баталгаажуулах код: {code}\n\nКод {minutes} минутын дараа хүчингүй болно.",
-        from_email=settings.DEFAULT_FROM_EMAIL,
-        recipient_list=[user.email],
-    )
+    try:
+        send_mail(
+            subject="Аялгуу — баталгаажуулах код",
+            message=f"Сайн байна уу, {user.username}!\n\nТаны баталгаажуулах код: {code}\n\nКод {minutes} минутын дараа хүчингүй болно.",
+            from_email=settings.DEFAULT_FROM_EMAIL,
+            recipient_list=[user.email],
+        )
+        return True
+    except Exception:
+        logger.exception("Баталгаажуулах код илгээж чадсангүй (backend=%s)", settings.EMAIL_BACKEND)
+        return False
 
 
 def session_response(user, http_status=status.HTTP_200_OK):
@@ -44,7 +60,13 @@ def register(request):
     serializer.is_valid(raise_exception=True)
     with transaction.atomic():
         user = serializer.save()
-        send_code(user)
+    # И-мэйлийг гүйлгээнээс гадуур илгээнэ: илгээлт удаашрах нь өгөгдлийн
+    # сангийн гүйлгээг барьж байх ёсгүй.
+    if not send_code(user):
+        return Response(
+            {"detail": "Баталгаажуулах код илгээхэд алдаа гарлаа. Түр хүлээгээд дахин илгээх товчийг дарна уу", "email": user.email},
+            status=status.HTTP_503_SERVICE_UNAVAILABLE,
+        )
     return Response({"email": user.email}, status=status.HTTP_201_CREATED)
 
 
@@ -78,8 +100,11 @@ def resend(request):
     record = getattr(user, "email_verification", None) if user else None
     if record is not None and not record.can_resend:
         return Response({"detail": "Түр хүлээгээд дахин оролдоно уу"}, status=status.HTTP_429_TOO_MANY_REQUESTS)
-    if user:
-        send_code(user)
+    if user and not send_code(user):
+        return Response(
+            {"detail": "Код илгээхэд алдаа гарлаа. Түр хүлээгээд дахин оролдоно уу"},
+            status=status.HTTP_503_SERVICE_UNAVAILABLE,
+        )
     # И-мэйл бүртгэлтэй эсэхийг ил гаргахгүйн тулд үргэлж ижил хариу өгнө
     return Response({"detail": "Хэрэв энэ и-мэйл баталгаажуулалт хүлээж байгаа бол шинэ код илгээлээ"})
 

@@ -18,6 +18,12 @@ export default function Register() {
       navigate("/verify", { state: { email: data.email, devCode: data.dev_code } });
     } catch (err) {
       const data = err.response?.data;
+      // Бүртгэл үүссэн ч код илгээгдээгүй бол (и-мэйлийн үйлчилгээ унасан)
+      // хэрэглэгчийг баталгаажуулах хуудас руу аваачиж, дахин илгээх боломж өгнө.
+      if (data?.email) {
+        navigate("/verify", { state: { email: data.email, notice: data.detail } });
+        return;
+      }
       setError(data ? Object.values(data).flat().join(" ") : "Бүртгүүлэхэд алдаа гарлаа");
     } finally {
       setBusy(false);
