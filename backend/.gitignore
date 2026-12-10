@@ -5,3 +5,6 @@ db.sqlite3
 media/*
 !media/.gitkeep
 .env
+# "Хоолой" горимын уншлага (нийт ~600 KB) — Render дээр хэрэгтэй тул оруулна
+!media/lyrics/
+!media/lyrics/*.mp3

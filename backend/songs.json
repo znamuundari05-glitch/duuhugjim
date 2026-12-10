@@ -1,1964 +1,2012 @@
 [
-{
-  "model": "songs.song",
-  "pk": 17,
-  "fields": {
-    "title": "Hairiin duu",
-    "artist": "Bayartsengel ft Ulaantsetseg",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Bayartsengel ft Ulaantsetseg - Hairiin duu.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:04:32.932Z"
+  {
+    "model": "songs.song",
+    "pk": 17,
+    "fields": {
+      "title": "Hairiin duu",
+      "artist": "Bayartsengel ft Ulaantsetseg",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Bayartsengel ft Ulaantsetseg - Hairiin duu.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:04:32.932Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 18,
+    "fields": {
+      "title": "Hairiig gantshan chamaas",
+      "artist": "D SIDE",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/D SIDE - Hairiig gantshan chamaas.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:04:32.937Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 19,
+    "fields": {
+      "title": "3AM IN MY SOUL",
+      "artist": "Gangaa",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Gangaa - 3AM IN MY SOUL.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:04:32.939Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 20,
+    "fields": {
+      "title": "Amarhan",
+      "artist": "NMN",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/NMN - Amarhan.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:04:32.942Z",
+      "lyrics": "Тэнэг байхаас залхахгүй ээ чиний хажууд\nЧамайг инээлгэж байвал энэ миний хожил\nХайр байхаас зайлахгүй ээ нэг л хачин\nЧиний дэргэд өөрийгөө гаднаас нь харах юмсан\nЯмар юм байх болдоо чи намайг хөөргөсөн\nНүүрээ будахаа больтол хайранд чинь хахаж байна\nЖаран хэл боллоо би энэ чигээрээ дахиад жаран жил байж болох уу\nЖаран жил жаргалтай амьдрахын тулд хоёулаа",
+      "lyrics_audio": "lyrics/song_20.mp3",
+      "lyrics_duration": 29.16
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 21,
+    "fields": {
+      "title": "Chinii l Umnu",
+      "artist": "Becca",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Becca - Chinii l Umnu.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.806Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 22,
+    "fields": {
+      "title": "Destiny",
+      "artist": "Gangaa",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Gangaa - Destiny.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.814Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 23,
+    "fields": {
+      "title": "5AM IN MY SOUL",
+      "artist": "Gangaa ft. Sai",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Gangaa ft. Sai - 5AM IN MY SOUL.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.816Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 24,
+    "fields": {
+      "title": "5 Sariin Boroo",
+      "artist": "Gangbay",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Gangbay - 5 Sariin Boroo.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.819Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 25,
+    "fields": {
+      "title": "Itgel yum shuu",
+      "artist": "L Boldbaatar",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/L Boldbaatar - Itgel yum shuu.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.821Z",
+      "lyrics": "Уудмын холоос ч гийгүүлэн байдаг\nУргах наран шиг туяарсан\nУяруухан хайранд чинь би\nҮргэлж мөнхийн гэрэлтэж явна аа би\nЗөндөө ихээр хүсэн хүлээсэн\nЗөнгөөр учирсан хайр минь юм шүү дээ чи минь\nАргадан аргадан чамайгаа л энхрийлсэн\nАриухан гэгээн итгэл юм шүү дээ",
+      "lyrics_audio": "lyrics/song_25.mp3",
+      "lyrics_duration": 24.312
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 26,
+    "fields": {
+      "title": "Amar baina uu",
+      "artist": "MC Collection ft. Jargalan",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/MC Collection ft. Jargalan - Amar baina uu.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.823Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 27,
+    "fields": {
+      "title": "Bolhi hun",
+      "artist": "NMN ft. Namuun",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/NMN ft. Namuun - Bolhi hun.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.826Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 28,
+    "fields": {
+      "title": "Margaashiin Nar Luu Hamt Ayalah Uu",
+      "artist": "Uka",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Uka - Margaashiin Nar Luu Hamt Ayalah Uu.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.828Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 29,
+    "fields": {
+      "title": "Mungu Bol Too",
+      "artist": "Vandebo",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Vandebo - Mungu Bol Too.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.829Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 30,
+    "fields": {
+      "title": "Sain Bodoj Uzsen Uu",
+      "artist": "Vandebo",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Vandebo - Sain Bodoj Uzsen Uu.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.832Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 31,
+    "fields": {
+      "title": "Chinii Nudeer",
+      "artist": "Vandebo ft. Anir",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Vandebo ft. Anir - Chinii Nudeer.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.835Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 32,
+    "fields": {
+      "title": "Dungun Dangan",
+      "artist": "Vandebo ft. Saryuna",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Vandebo ft. Saryuna - Dungun Dangan.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.838Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 33,
+    "fields": {
+      "title": "Чамаас би асууя",
+      "artist": "Маргад & Нараа",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Маргад & Нараа - Чамаас би асууя.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:53:24.840Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 34,
+    "fields": {
+      "title": "Zogsohgui",
+      "artist": "Big Gee ft. Vandebo",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Big Gee ft. Vandebo - Zogsohgui.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "medium",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:34:59.364Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 35,
+    "fields": {
+      "title": "MONGOL GOYOL",
+      "artist": "Camerton",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Camerton - MONGOL GOYOL.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "medium",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:34:59.369Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 36,
+    "fields": {
+      "title": "TERBUM",
+      "artist": "FRUITYBAACHKA, BEKTOR PETROVIC",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/FRUITYBAACHKA, BEKTOR PETROVIC - TERBUM.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "medium",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:34:59.372Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 37,
+    "fields": {
+      "title": "Manan",
+      "artist": "Haranga",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Haranga - Manan.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "medium",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:34:59.376Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 38,
+    "fields": {
+      "title": "hairiin club",
+      "artist": "Mix",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Mix - hairiin club.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "medium",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:34:59.379Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 39,
+    "fields": {
+      "title": "Suuliin udaa",
+      "artist": "Rafor, Shuwu",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Rafor, Shuwu - Suuliin udaa.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "medium",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:34:59.382Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 40,
+    "fields": {
+      "title": "Uzesgelen Goo",
+      "artist": "Togtuun",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Togtuun - Uzesgelen Goo.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "medium",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:34:59.385Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 41,
+    "fields": {
+      "title": "Hooson",
+      "artist": "Uka",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Uka - Hooson.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "medium",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:34:59.389Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 42,
+    "fields": {
+      "title": "Hyzgaar",
+      "artist": "Vandebo, Hurd",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Vandebo, Hurd - Hyzgaar.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "medium",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:34:59.392Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 43,
+    "fields": {
+      "title": "Толин хул",
+      "artist": "Лхагваа",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Лхагваа - Толин хул.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "medium",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:34:59.395Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 44,
+    "fields": {
+      "title": "ARAJIM",
+      "artist": "Anar",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Anar - ARAJIM.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "hard",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:50:11.278Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 45,
+    "fields": {
+      "title": "Hamtdaa",
+      "artist": "Big Gee ft. X-Vit",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Big Gee ft. X-Vit - Hamtdaa.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "hard",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:50:11.286Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 46,
+    "fields": {
+      "title": "6 Honog",
+      "artist": "D45",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/D45 - 6 Honog.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "hard",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:50:11.289Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 47,
+    "fields": {
+      "title": "You Win",
+      "artist": "Extacy",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Extacy - You Win.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "hard",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:50:11.293Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 48,
+    "fields": {
+      "title": "Oh Na Na",
+      "artist": "Ginjin ft. Shuwu, Key K",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Ginjin ft. Shuwu, Key K - Oh Na Na.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "hard",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:50:11.297Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 49,
+    "fields": {
+      "title": "Ene Bol Durlal Bish",
+      "artist": "Haranga",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Haranga - Ene Bol Durlal Bish.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "hard",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:50:11.300Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 50,
+    "fields": {
+      "title": "Бодлын гүнээс",
+      "artist": "mxrningstar",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/mxrningstar - Бодлын гүнээс.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "hard",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:50:11.303Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 51,
+    "fields": {
+      "title": "LOVE IT",
+      "artist": "Roockie x Yung Bu",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Roockie x Yung Bu - LOVE IT.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "hard",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:50:11.305Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 52,
+    "fields": {
+      "title": "Compass",
+      "artist": "Tsetse, Bilguun",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Tsetse, Bilguun - Compass.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "hard",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:50:11.310Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 53,
+    "fields": {
+      "title": "Nandin Hair",
+      "artist": "ZORIGOO ft. ARTEZ",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/ZORIGOO ft. ARTEZ - Nandin Hair.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 4,
+      "difficulty": "hard",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T14:50:11.313Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 54,
+    "fields": {
+      "title": "Quarantine Mood (feat. Ujin)",
+      "artist": "AM-C",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/AM-C - Quarantine Mood (feat. Ujin).mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T03:56:33.761Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 55,
+    "fields": {
+      "title": "Tsasan Ayalguu",
+      "artist": "Ariunaa",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Ariunaa - Tsasan Ayalguu.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T03:56:33.786Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 56,
+    "fields": {
+      "title": "Togtokhoo Boliloo",
+      "artist": "Batbayar, Batbold",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Batbayar, Batbold - Togtokhoo Boliloo.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T03:56:33.814Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 57,
+    "fields": {
+      "title": "Chamd Uldeey",
+      "artist": "Choijoo",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Choijoo - Chamd Uldeey.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T03:56:33.818Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 58,
+    "fields": {
+      "title": "Uguilen Sanana",
+      "artist": "Haranga",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Haranga - Uguilen Sanana.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T03:56:33.823Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 59,
+    "fields": {
+      "title": "Tsergiin Bodol",
+      "artist": "Hurd",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Hurd - Tsergiin Bodol.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T03:56:33.826Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 60,
+    "fields": {
+      "title": "Shine Jil (feat. Tselmuun)",
+      "artist": "Ice Top",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Ice Top - Shine Jil (feat. Tselmuun).mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T03:56:33.830Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 61,
+    "fields": {
+      "title": "Evderhii Hun (feat. Uyanga)",
+      "artist": "Rokit Bay",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Rokit Bay - Evderhii Hun (feat. Uyanga).mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T03:56:33.833Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 62,
+    "fields": {
+      "title": "Ardiin Bagsh (feat. Kh.Sumyaadorj, N.Tuvshin, B.Temuujin)",
+      "artist": "Tatar",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Tatar - Ardiin Bagsh (feat. Kh.Sumyaadorj, N.Tuvshin, B.Temuujin).mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T03:56:33.837Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 63,
+    "fields": {
+      "title": "Boroo",
+      "artist": "Tatar",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Tatar - Boroo.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T03:56:33.841Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 64,
+    "fields": {
+      "title": "Durtai Udur",
+      "artist": "2 Huu",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/2 Huu - Durtai Udur.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T04:29:13.087Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 65,
+    "fields": {
+      "title": "Uliral",
+      "artist": "Big Gee",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Big Gee - Uliral.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T04:29:13.093Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 66,
+    "fields": {
+      "title": "DNA",
+      "artist": "Gangaa",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Gangaa - DNA.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T04:29:13.096Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 67,
+    "fields": {
+      "title": "Microphonii Ard",
+      "artist": "Gee, Tulgat, Rokit Bay",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Gee, Tulgat, Rokit Bay - Microphonii Ard.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T04:29:13.099Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 68,
+    "fields": {
+      "title": "Zurgaan Utastai Banzan Gitar",
+      "artist": "Luuya Beska",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Luuya Beska - Zurgaan Utastai Banzan Gitar.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T04:29:13.103Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 69,
+    "fields": {
+      "title": "Sarnii Saruultaid",
+      "artist": "Namsrainorov",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Namsrainorov - Sarnii Saruultaid.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T04:29:13.107Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 70,
+    "fields": {
+      "title": "Tengri Mandan Badrag (feat. Ayas Damdyn)",
+      "artist": "ThunderZ",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/ThunderZ - Tengri Mandan Badrag (feat. Ayas Damdyn).mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T04:29:13.111Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 71,
+    "fields": {
+      "title": "Gants",
+      "artist": "Tsetse",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Tsetse - Gants.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T04:29:13.115Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 72,
+    "fields": {
+      "title": "17 нас",
+      "artist": "Зоригт",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Зоригт - 17 нас.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-11-17T04:29:13.118Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 73,
+    "fields": {
+      "title": "Love Options",
+      "artist": "BESTie",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/BESTie - Love Options.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T12:57:57.872Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 74,
+    "fields": {
+      "title": "HARU HARU",
+      "artist": "BIGBANG",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/BIGBANG - HARU HARU.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T12:57:57.962Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 75,
+    "fields": {
+      "title": "REDRED",
+      "artist": "CORTIS",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/CORTIS - REDRED.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T12:57:57.969Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 76,
+    "fields": {
+      "title": "Good Goodbye",
+      "artist": "HWASA",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/HWASA - Good Goodbye.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T12:57:57.974Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 77,
+    "fields": {
+      "title": "Killin' It Girl",
+      "artist": "j-hope",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/j-hope - Killin' It Girl.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T12:57:57.978Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 78,
+    "fields": {
+      "title": "Day by Day",
+      "artist": "T-ara",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/T-ara - Day by Day.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T12:57:57.984Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 79,
+    "fields": {
+      "title": "Trouble Maker",
+      "artist": "Trouble Maker",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Trouble Maker - Trouble Maker.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T12:57:57.986Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 80,
+    "fields": {
+      "title": "I Am The Best",
+      "artist": "2NE1",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/2NE1 - I Am The Best.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "medium",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:34:48.846Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 81,
+    "fields": {
+      "title": "Playing With Fire",
+      "artist": "BLACKPINK",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/BLACKPINK - Playing With Fire.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "medium",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:34:48.858Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 82,
+    "fields": {
+      "title": "Love Scenario",
+      "artist": "iKON",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/iKON - Love Scenario.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "medium",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:34:48.866Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 83,
+    "fields": {
+      "title": "like JENNIE",
+      "artist": "JENNIE",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/JENNIE - like JENNIE.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "medium",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:34:48.871Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 84,
+    "fields": {
+      "title": "Eyes, Nose, Lips",
+      "artist": "TAEYANG",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/TAEYANG - Eyes, Nose, Lips.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "medium",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:34:48.882Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 85,
+    "fields": {
+      "title": "What is Love",
+      "artist": "TWICE",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/TWICE - What is Love.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "medium",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:34:48.891Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 86,
+    "fields": {
+      "title": "If You",
+      "artist": "BIGBANG",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/BIGBANG - If You.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "hard",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:47:49.608Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 87,
+    "fields": {
+      "title": "LIES",
+      "artist": "BIGBANG",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/BIGBANG - LIES.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "hard",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:47:49.621Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 88,
+    "fields": {
+      "title": "MIC Drop",
+      "artist": "BTS",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/BTS - MIC Drop.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "hard",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:47:49.625Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 89,
+    "fields": {
+      "title": "Save ME",
+      "artist": "BTS",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/BTS - Save ME.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "hard",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:47:49.632Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 90,
+    "fields": {
+      "title": "Stay With Me",
+      "artist": "CHANYEOL, PUNCH",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/CHANYEOL, PUNCH - Stay With Me.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "hard",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:47:49.636Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 91,
+    "fields": {
+      "title": "Seoul City",
+      "artist": "JENNIE",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/JENNIE - Seoul City.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "hard",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:47:49.645Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 92,
+    "fields": {
+      "title": "My Love",
+      "artist": "Lee Seung Chul",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Lee Seung Chul - My Love.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "hard",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:47:49.651Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 93,
+    "fields": {
+      "title": "Life Goes On",
+      "artist": "BTS",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/BTS - Life Goes On.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:57:44.051Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 94,
+    "fields": {
+      "title": "Everytime",
+      "artist": "CHEN, Punch",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/CHEN, Punch - Everytime.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:57:44.084Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 95,
+    "fields": {
+      "title": "We Were In Love",
+      "artist": "Davichi, T-ara",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Davichi, T-ara - We Were In Love.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:57:44.091Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 96,
+    "fields": {
+      "title": "If You",
+      "artist": "Jungkook",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Jungkook - If You.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T14:57:44.099Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 97,
+    "fields": {
+      "title": "LOSER",
+      "artist": "BIGBANG",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/BIGBANG - LOSER.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:04:15.337Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 98,
+    "fields": {
+      "title": "Start",
+      "artist": "Gaho",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Gaho - Start.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:04:15.378Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 99,
+    "fields": {
+      "title": "Seven",
+      "artist": "Jungkook",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Jungkook - Seven.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:04:15.408Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 100,
+    "fields": {
+      "title": "Once Again",
+      "artist": "Mad Clown, Kim Na Young",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Mad Clown, Kim Na Young - Once Again.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "korean",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:04:15.420Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 101,
+    "fields": {
+      "title": "I Wanna Be Yours",
+      "artist": "Arctic Monkeys",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Arctic Monkeys - I Wanna Be Yours.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:13:13.498Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 102,
+    "fields": {
+      "title": "Baby",
+      "artist": "Justin Bieber",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Justin Bieber - Baby.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:13:13.577Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 103,
+    "fields": {
+      "title": "Escapism",
+      "artist": "RAYE, 070 Shake",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/RAYE, 070 Shake - Escapism.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:13:13.584Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 104,
+    "fields": {
+      "title": "Chandelier",
+      "artist": "Sia",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Sia - Chandelier.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:13:13.592Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 105,
+    "fields": {
+      "title": "Snowman",
+      "artist": "Sia",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Sia - Snowman.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:13:13.598Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 106,
+    "fields": {
+      "title": "WILDFLOWER",
+      "artist": "Billie Eilish",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Billie Eilish - WILDFLOWER.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "medium",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:20:07.862Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 107,
+    "fields": {
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga, Bruno Mars",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Lady Gaga, Bruno Mars - Die With A Smile.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "medium",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:20:07.869Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 108,
+    "fields": {
+      "title": "Young And Beautiful",
+      "artist": "Lana Del Rey",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Lana Del Rey - Young And Beautiful.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "medium",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:20:07.872Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 109,
+    "fields": {
+      "title": "deja vu",
+      "artist": "Olivia Rodrigo",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Olivia Rodrigo - deja vu.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "medium",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:20:07.875Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 110,
+    "fields": {
+      "title": "One Of The Girls",
+      "artist": "The Weeknd, JENNIE, Lily-Rose Depp",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/The Weeknd, JENNIE, Lily-Rose Depp - One Of The Girls.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "medium",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:20:07.878Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 111,
+    "fields": {
+      "title": "Love Me Harder",
+      "artist": "Ariana Grande, The Weeknd",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Ariana Grande, The Weeknd - Love Me Harder.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "hard",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:26:53.070Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 112,
+    "fields": {
+      "title": "Attention",
+      "artist": "Charlie Puth",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Charlie Puth - Attention.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "hard",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:26:53.077Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 113,
+    "fields": {
+      "title": "We Don't Talk Anymore",
+      "artist": "Charlie Puth",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Charlie Puth - We Don't Talk Anymore.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "hard",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:26:53.080Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 114,
+    "fields": {
+      "title": "Beauty And A Beat",
+      "artist": "Justin Bieber",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Justin Bieber - Beauty And A Beat.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "hard",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:26:53.083Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 115,
+    "fields": {
+      "title": "La La La",
+      "artist": "Naughty Boy",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Naughty Boy - La La La.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "hard",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:26:53.085Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 116,
+    "fields": {
+      "title": "Ordinary",
+      "artist": "Alex Warren",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Alex Warren - Ordinary.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:31:38.330Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 117,
+    "fields": {
+      "title": "It's You",
+      "artist": "Ali Gatie",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Ali Gatie - It's You.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:31:38.340Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 118,
+    "fields": {
+      "title": "7 rings",
+      "artist": "Ariana Grande",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Ariana Grande - 7 rings.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:31:38.342Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 119,
+    "fields": {
+      "title": "Dracula",
+      "artist": "Tame Impala",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Tame Impala - Dracula.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:31:38.345Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 120,
+    "fields": {
+      "title": "Sweater Weather",
+      "artist": "The Neighbourhood",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/The Neighbourhood - Sweater Weather.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "expert",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:31:38.349Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 121,
+    "fields": {
+      "title": "Set Fire to the Rain",
+      "artist": "Adele",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Adele - Set Fire to the Rain.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:36:35.468Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 122,
+    "fields": {
+      "title": "hate that i made you love me",
+      "artist": "Ariana Grande",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Ariana Grande - hate that i made you love me.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:36:35.474Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 123,
+    "fields": {
+      "title": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Billie Eilish - BIRDS OF A FEATHER.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:36:35.478Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 124,
+    "fields": {
+      "title": "Girls Like You",
+      "artist": "Maroon 5",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Maroon 5 - Girls Like You.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:36:35.481Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 125,
+    "fields": {
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "genre": "",
+      "year": null,
+      "audio_file": "songs/Wham! - Last Christmas.mp3",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "impossible",
+      "category": "foreign",
+      "is_popular": true,
+      "created_at": "2026-12-09T15:36:35.483Z"
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 126,
+    "fields": {
+      "title": "Olon",
+      "artist": "Vandebo",
+      "genre": "",
+      "year": null,
+      "audio_file": "",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:04:32.932Z",
+      "lyrics": "Чиний сэтгэл яг л Яармаг нисэх чиглэл шиг\nОрох зайгүй ээ би, Хан-Уулын нислэг шиг\nХэлсэн үг бүрийг чинь хөгжим болгож хуурцаглъя\nУлаанбаатарын угаартай амьсгалыг чинь уушиглъя\nЧиний тухай дуулахад тэдний уухай\nНамайг бүчнэ тэд бүжин\nМиний муухай дуулах тэдэнд махаа\nБайхгүй хайрлана хайрын хүчин",
+      "lyrics_audio": "lyrics/song_128.mp3",
+      "lyrics_duration": 26.568
+    }
+  },
+  {
+    "model": "songs.song",
+    "pk": 127,
+    "fields": {
+      "title": "Namaig Too",
+      "artist": "Vandebo",
+      "genre": "",
+      "year": null,
+      "audio_file": "",
+      "audio_url": "",
+      "cover": "",
+      "clip_start": 0,
+      "difficulty": "easy",
+      "category": "mongol",
+      "is_popular": true,
+      "created_at": "2026-10-28T13:04:32.932Z",
+      "lyrics": "Надад боломж олгосон охидуудын тоогоор\nНэг хоёр гурав дөрөв\nТайзан дээр чамд дуулъя гоо гоо\nИх сайхан харагдаж байна\nХасах гуч хамаагүй чам руу\nДөч тавь ч хамаагүй\nЦасан дээр бүжиглэе би танго\nТанго танго",
+      "lyrics_audio": "lyrics/song_129.mp3",
+      "lyrics_duration": 21.504
+    }
   }
-},
-{
-  "model": "songs.song",
-  "pk": 18,
-  "fields": {
-    "title": "Hairiig gantshan chamaas",
-    "artist": "D SIDE",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/D SIDE - Hairiig gantshan chamaas.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:04:32.937Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 19,
-  "fields": {
-    "title": "3AM IN MY SOUL",
-    "artist": "Gangaa",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Gangaa - 3AM IN MY SOUL.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:04:32.939Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 20,
-  "fields": {
-    "title": "Amarhan",
-    "artist": "NMN",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/NMN - Amarhan.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:04:32.942Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 21,
-  "fields": {
-    "title": "Chinii l Umnu",
-    "artist": "Becca",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Becca - Chinii l Umnu.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.806Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 22,
-  "fields": {
-    "title": "Destiny",
-    "artist": "Gangaa",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Gangaa - Destiny.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.814Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 23,
-  "fields": {
-    "title": "5AM IN MY SOUL",
-    "artist": "Gangaa ft. Sai",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Gangaa ft. Sai - 5AM IN MY SOUL.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.816Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 24,
-  "fields": {
-    "title": "5 Sariin Boroo",
-    "artist": "Gangbay",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Gangbay - 5 Sariin Boroo.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.819Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 25,
-  "fields": {
-    "title": "Itgel yum shuu",
-    "artist": "L Boldbaatar",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/L Boldbaatar - Itgel yum shuu.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.821Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 26,
-  "fields": {
-    "title": "Amar baina uu",
-    "artist": "MC Collection ft. Jargalan",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/MC Collection ft. Jargalan - Amar baina uu.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.823Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 27,
-  "fields": {
-    "title": "Bolhi hun",
-    "artist": "NMN ft. Namuun",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/NMN ft. Namuun - Bolhi hun.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.826Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 28,
-  "fields": {
-    "title": "Margaashiin Nar Luu Hamt Ayalah Uu",
-    "artist": "Uka",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Uka - Margaashiin Nar Luu Hamt Ayalah Uu.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.828Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 29,
-  "fields": {
-    "title": "Mungu Bol Too",
-    "artist": "Vandebo",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Vandebo - Mungu Bol Too.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.829Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 30,
-  "fields": {
-    "title": "Sain Bodoj Uzsen Uu",
-    "artist": "Vandebo",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Vandebo - Sain Bodoj Uzsen Uu.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.832Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 31,
-  "fields": {
-    "title": "Chinii Nudeer",
-    "artist": "Vandebo ft. Anir",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Vandebo ft. Anir - Chinii Nudeer.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.835Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 32,
-  "fields": {
-    "title": "Dungun Dangan",
-    "artist": "Vandebo ft. Saryuna",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Vandebo ft. Saryuna - Dungun Dangan.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.838Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 33,
-  "fields": {
-    "title": "Чамаас би асууя",
-    "artist": "Маргад & Нараа",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Маргад & Нараа - Чамаас би асууя.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "easy",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T13:53:24.840Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 34,
-  "fields": {
-    "title": "Zogsohgui",
-    "artist": "Big Gee ft. Vandebo",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Big Gee ft. Vandebo - Zogsohgui.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "medium",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:34:59.364Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 35,
-  "fields": {
-    "title": "MONGOL GOYOL",
-    "artist": "Camerton",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Camerton - MONGOL GOYOL.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "medium",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:34:59.369Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 36,
-  "fields": {
-    "title": "TERBUM",
-    "artist": "FRUITYBAACHKA, BEKTOR PETROVIC",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/FRUITYBAACHKA, BEKTOR PETROVIC - TERBUM.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "medium",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:34:59.372Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 37,
-  "fields": {
-    "title": "Manan",
-    "artist": "Haranga",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Haranga - Manan.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "medium",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:34:59.376Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 38,
-  "fields": {
-    "title": "hairiin club",
-    "artist": "Mix",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Mix - hairiin club.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "medium",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:34:59.379Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 39,
-  "fields": {
-    "title": "Suuliin udaa",
-    "artist": "Rafor, Shuwu",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Rafor, Shuwu - Suuliin udaa.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "medium",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:34:59.382Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 40,
-  "fields": {
-    "title": "Uzesgelen Goo",
-    "artist": "Togtuun",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Togtuun - Uzesgelen Goo.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "medium",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:34:59.385Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 41,
-  "fields": {
-    "title": "Hooson",
-    "artist": "Uka",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Uka - Hooson.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "medium",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:34:59.389Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 42,
-  "fields": {
-    "title": "Hyzgaar",
-    "artist": "Vandebo, Hurd",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Vandebo, Hurd - Hyzgaar.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "medium",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:34:59.392Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 43,
-  "fields": {
-    "title": "Толин хул",
-    "artist": "Лхагваа",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Лхагваа - Толин хул.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "medium",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:34:59.395Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 44,
-  "fields": {
-    "title": "ARAJIM",
-    "artist": "Anar",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Anar - ARAJIM.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "hard",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:50:11.278Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 45,
-  "fields": {
-    "title": "Hamtdaa",
-    "artist": "Big Gee ft. X-Vit",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Big Gee ft. X-Vit - Hamtdaa.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "hard",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:50:11.286Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 46,
-  "fields": {
-    "title": "6 Honog",
-    "artist": "D45",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/D45 - 6 Honog.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "hard",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:50:11.289Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 47,
-  "fields": {
-    "title": "You Win",
-    "artist": "Extacy",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Extacy - You Win.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "hard",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:50:11.293Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 48,
-  "fields": {
-    "title": "Oh Na Na",
-    "artist": "Ginjin ft. Shuwu, Key K",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Ginjin ft. Shuwu, Key K - Oh Na Na.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "hard",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:50:11.297Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 49,
-  "fields": {
-    "title": "Ene Bol Durlal Bish",
-    "artist": "Haranga",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Haranga - Ene Bol Durlal Bish.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "hard",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:50:11.300Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 50,
-  "fields": {
-    "title": "Бодлын гүнээс",
-    "artist": "mxrningstar",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/mxrningstar - Бодлын гүнээс.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "hard",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:50:11.303Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 51,
-  "fields": {
-    "title": "LOVE IT",
-    "artist": "Roockie x Yung Bu",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Roockie x Yung Bu - LOVE IT.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "hard",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:50:11.305Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 52,
-  "fields": {
-    "title": "Compass",
-    "artist": "Tsetse, Bilguun",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Tsetse, Bilguun - Compass.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "hard",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:50:11.310Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 53,
-  "fields": {
-    "title": "Nandin Hair",
-    "artist": "ZORIGOO ft. ARTEZ",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/ZORIGOO ft. ARTEZ - Nandin Hair.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 4,
-    "difficulty": "hard",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-10-28T14:50:11.313Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 54,
-  "fields": {
-    "title": "Quarantine Mood (feat. Ujin)",
-    "artist": "AM-C",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/AM-C - Quarantine Mood (feat. Ujin).mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T03:56:33.761Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 55,
-  "fields": {
-    "title": "Tsasan Ayalguu",
-    "artist": "Ariunaa",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Ariunaa - Tsasan Ayalguu.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T03:56:33.786Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 56,
-  "fields": {
-    "title": "Togtokhoo Boliloo",
-    "artist": "Batbayar, Batbold",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Batbayar, Batbold - Togtokhoo Boliloo.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T03:56:33.814Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 57,
-  "fields": {
-    "title": "Chamd Uldeey",
-    "artist": "Choijoo",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Choijoo - Chamd Uldeey.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T03:56:33.818Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 58,
-  "fields": {
-    "title": "Uguilen Sanana",
-    "artist": "Haranga",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Haranga - Uguilen Sanana.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T03:56:33.823Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 59,
-  "fields": {
-    "title": "Tsergiin Bodol",
-    "artist": "Hurd",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Hurd - Tsergiin Bodol.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T03:56:33.826Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 60,
-  "fields": {
-    "title": "Shine Jil (feat. Tselmuun)",
-    "artist": "Ice Top",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Ice Top - Shine Jil (feat. Tselmuun).mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T03:56:33.830Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 61,
-  "fields": {
-    "title": "Evderhii Hun (feat. Uyanga)",
-    "artist": "Rokit Bay",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Rokit Bay - Evderhii Hun (feat. Uyanga).mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T03:56:33.833Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 62,
-  "fields": {
-    "title": "Ardiin Bagsh (feat. Kh.Sumyaadorj, N.Tuvshin, B.Temuujin)",
-    "artist": "Tatar",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Tatar - Ardiin Bagsh (feat. Kh.Sumyaadorj, N.Tuvshin, B.Temuujin).mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T03:56:33.837Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 63,
-  "fields": {
-    "title": "Boroo",
-    "artist": "Tatar",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Tatar - Boroo.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T03:56:33.841Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 64,
-  "fields": {
-    "title": "Durtai Udur",
-    "artist": "2 Huu",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/2 Huu - Durtai Udur.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T04:29:13.087Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 65,
-  "fields": {
-    "title": "Uliral",
-    "artist": "Big Gee",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Big Gee - Uliral.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T04:29:13.093Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 66,
-  "fields": {
-    "title": "DNA",
-    "artist": "Gangaa",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Gangaa - DNA.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T04:29:13.096Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 67,
-  "fields": {
-    "title": "Microphonii Ard",
-    "artist": "Gee, Tulgat, Rokit Bay",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Gee, Tulgat, Rokit Bay - Microphonii Ard.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T04:29:13.099Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 68,
-  "fields": {
-    "title": "Zurgaan Utastai Banzan Gitar",
-    "artist": "Luuya Beska",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Luuya Beska - Zurgaan Utastai Banzan Gitar.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T04:29:13.103Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 69,
-  "fields": {
-    "title": "Sarnii Saruultaid",
-    "artist": "Namsrainorov",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Namsrainorov - Sarnii Saruultaid.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T04:29:13.107Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 70,
-  "fields": {
-    "title": "Tengri Mandan Badrag (feat. Ayas Damdyn)",
-    "artist": "ThunderZ",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/ThunderZ - Tengri Mandan Badrag (feat. Ayas Damdyn).mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T04:29:13.111Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 71,
-  "fields": {
-    "title": "Gants",
-    "artist": "Tsetse",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Tsetse - Gants.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T04:29:13.115Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 72,
-  "fields": {
-    "title": "17 нас",
-    "artist": "Зоригт",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Зоригт - 17 нас.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "mongol",
-    "is_popular": true,
-    "created_at": "2026-11-17T04:29:13.118Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 73,
-  "fields": {
-    "title": "Love Options",
-    "artist": "BESTie",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/BESTie - Love Options.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "easy",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T12:57:57.872Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 74,
-  "fields": {
-    "title": "HARU HARU",
-    "artist": "BIGBANG",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/BIGBANG - HARU HARU.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "easy",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T12:57:57.962Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 75,
-  "fields": {
-    "title": "REDRED",
-    "artist": "CORTIS",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/CORTIS - REDRED.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "easy",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T12:57:57.969Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 76,
-  "fields": {
-    "title": "Good Goodbye",
-    "artist": "HWASA",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/HWASA - Good Goodbye.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "easy",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T12:57:57.974Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 77,
-  "fields": {
-    "title": "Killin' It Girl",
-    "artist": "j-hope",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/j-hope - Killin' It Girl.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "easy",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T12:57:57.978Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 78,
-  "fields": {
-    "title": "Day by Day",
-    "artist": "T-ara",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/T-ara - Day by Day.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "easy",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T12:57:57.984Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 79,
-  "fields": {
-    "title": "Trouble Maker",
-    "artist": "Trouble Maker",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Trouble Maker - Trouble Maker.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "easy",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T12:57:57.986Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 80,
-  "fields": {
-    "title": "I Am The Best",
-    "artist": "2NE1",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/2NE1 - I Am The Best.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "medium",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:34:48.846Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 81,
-  "fields": {
-    "title": "Playing With Fire",
-    "artist": "BLACKPINK",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/BLACKPINK - Playing With Fire.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "medium",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:34:48.858Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 82,
-  "fields": {
-    "title": "Love Scenario",
-    "artist": "iKON",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/iKON - Love Scenario.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "medium",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:34:48.866Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 83,
-  "fields": {
-    "title": "like JENNIE",
-    "artist": "JENNIE",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/JENNIE - like JENNIE.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "medium",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:34:48.871Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 84,
-  "fields": {
-    "title": "Eyes, Nose, Lips",
-    "artist": "TAEYANG",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/TAEYANG - Eyes, Nose, Lips.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "medium",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:34:48.882Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 85,
-  "fields": {
-    "title": "What is Love",
-    "artist": "TWICE",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/TWICE - What is Love.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "medium",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:34:48.891Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 86,
-  "fields": {
-    "title": "If You",
-    "artist": "BIGBANG",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/BIGBANG - If You.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "hard",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:47:49.608Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 87,
-  "fields": {
-    "title": "LIES",
-    "artist": "BIGBANG",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/BIGBANG - LIES.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "hard",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:47:49.621Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 88,
-  "fields": {
-    "title": "MIC Drop",
-    "artist": "BTS",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/BTS - MIC Drop.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "hard",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:47:49.625Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 89,
-  "fields": {
-    "title": "Save ME",
-    "artist": "BTS",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/BTS - Save ME.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "hard",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:47:49.632Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 90,
-  "fields": {
-    "title": "Stay With Me",
-    "artist": "CHANYEOL, PUNCH",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/CHANYEOL, PUNCH - Stay With Me.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "hard",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:47:49.636Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 91,
-  "fields": {
-    "title": "Seoul City",
-    "artist": "JENNIE",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/JENNIE - Seoul City.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "hard",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:47:49.645Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 92,
-  "fields": {
-    "title": "My Love",
-    "artist": "Lee Seung Chul",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Lee Seung Chul - My Love.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "hard",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:47:49.651Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 93,
-  "fields": {
-    "title": "Life Goes On",
-    "artist": "BTS",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/BTS - Life Goes On.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:57:44.051Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 94,
-  "fields": {
-    "title": "Everytime",
-    "artist": "CHEN, Punch",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/CHEN, Punch - Everytime.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:57:44.084Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 95,
-  "fields": {
-    "title": "We Were In Love",
-    "artist": "Davichi, T-ara",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Davichi, T-ara - We Were In Love.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:57:44.091Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 96,
-  "fields": {
-    "title": "If You",
-    "artist": "Jungkook",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Jungkook - If You.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T14:57:44.099Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 97,
-  "fields": {
-    "title": "LOSER",
-    "artist": "BIGBANG",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/BIGBANG - LOSER.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:04:15.337Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 98,
-  "fields": {
-    "title": "Start",
-    "artist": "Gaho",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Gaho - Start.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:04:15.378Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 99,
-  "fields": {
-    "title": "Seven",
-    "artist": "Jungkook",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Jungkook - Seven.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:04:15.408Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 100,
-  "fields": {
-    "title": "Once Again",
-    "artist": "Mad Clown, Kim Na Young",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Mad Clown, Kim Na Young - Once Again.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "korean",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:04:15.420Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 101,
-  "fields": {
-    "title": "I Wanna Be Yours",
-    "artist": "Arctic Monkeys",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Arctic Monkeys - I Wanna Be Yours.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "easy",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:13:13.498Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 102,
-  "fields": {
-    "title": "Baby",
-    "artist": "Justin Bieber",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Justin Bieber - Baby.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "easy",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:13:13.577Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 103,
-  "fields": {
-    "title": "Escapism",
-    "artist": "RAYE, 070 Shake",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/RAYE, 070 Shake - Escapism.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "easy",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:13:13.584Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 104,
-  "fields": {
-    "title": "Chandelier",
-    "artist": "Sia",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Sia - Chandelier.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "easy",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:13:13.592Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 105,
-  "fields": {
-    "title": "Snowman",
-    "artist": "Sia",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Sia - Snowman.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "easy",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:13:13.598Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 106,
-  "fields": {
-    "title": "WILDFLOWER",
-    "artist": "Billie Eilish",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Billie Eilish - WILDFLOWER.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "medium",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:20:07.862Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 107,
-  "fields": {
-    "title": "Die With A Smile",
-    "artist": "Lady Gaga, Bruno Mars",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Lady Gaga, Bruno Mars - Die With A Smile.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "medium",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:20:07.869Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 108,
-  "fields": {
-    "title": "Young And Beautiful",
-    "artist": "Lana Del Rey",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Lana Del Rey - Young And Beautiful.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "medium",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:20:07.872Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 109,
-  "fields": {
-    "title": "deja vu",
-    "artist": "Olivia Rodrigo",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Olivia Rodrigo - deja vu.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "medium",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:20:07.875Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 110,
-  "fields": {
-    "title": "One Of The Girls",
-    "artist": "The Weeknd, JENNIE, Lily-Rose Depp",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/The Weeknd, JENNIE, Lily-Rose Depp - One Of The Girls.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "medium",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:20:07.878Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 111,
-  "fields": {
-    "title": "Love Me Harder",
-    "artist": "Ariana Grande, The Weeknd",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Ariana Grande, The Weeknd - Love Me Harder.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "hard",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:26:53.070Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 112,
-  "fields": {
-    "title": "Attention",
-    "artist": "Charlie Puth",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Charlie Puth - Attention.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "hard",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:26:53.077Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 113,
-  "fields": {
-    "title": "We Don't Talk Anymore",
-    "artist": "Charlie Puth",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Charlie Puth - We Don't Talk Anymore.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "hard",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:26:53.080Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 114,
-  "fields": {
-    "title": "Beauty And A Beat",
-    "artist": "Justin Bieber",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Justin Bieber - Beauty And A Beat.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "hard",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:26:53.083Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 115,
-  "fields": {
-    "title": "La La La",
-    "artist": "Naughty Boy",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Naughty Boy - La La La.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "hard",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:26:53.085Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 116,
-  "fields": {
-    "title": "Ordinary",
-    "artist": "Alex Warren",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Alex Warren - Ordinary.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:31:38.330Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 117,
-  "fields": {
-    "title": "It's You",
-    "artist": "Ali Gatie",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Ali Gatie - It's You.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:31:38.340Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 118,
-  "fields": {
-    "title": "7 rings",
-    "artist": "Ariana Grande",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Ariana Grande - 7 rings.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:31:38.342Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 119,
-  "fields": {
-    "title": "Dracula",
-    "artist": "Tame Impala",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Tame Impala - Dracula.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:31:38.345Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 120,
-  "fields": {
-    "title": "Sweater Weather",
-    "artist": "The Neighbourhood",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/The Neighbourhood - Sweater Weather.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "expert",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:31:38.349Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 121,
-  "fields": {
-    "title": "Set Fire to the Rain",
-    "artist": "Adele",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Adele - Set Fire to the Rain.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:36:35.468Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 122,
-  "fields": {
-    "title": "hate that i made you love me",
-    "artist": "Ariana Grande",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Ariana Grande - hate that i made you love me.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:36:35.474Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 123,
-  "fields": {
-    "title": "BIRDS OF A FEATHER",
-    "artist": "Billie Eilish",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Billie Eilish - BIRDS OF A FEATHER.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:36:35.478Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 124,
-  "fields": {
-    "title": "Girls Like You",
-    "artist": "Maroon 5",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Maroon 5 - Girls Like You.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:36:35.481Z"
-  }
-},
-{
-  "model": "songs.song",
-  "pk": 125,
-  "fields": {
-    "title": "Last Christmas",
-    "artist": "Wham!",
-    "genre": "",
-    "year": null,
-    "audio_file": "songs/Wham! - Last Christmas.mp3",
-    "audio_url": "",
-    "cover": "",
-    "clip_start": 0,
-    "difficulty": "impossible",
-    "category": "foreign",
-    "is_popular": true,
-    "created_at": "2026-12-09T15:36:35.483Z"
-  }
-}
 ]
