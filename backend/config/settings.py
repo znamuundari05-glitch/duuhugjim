@@ -183,6 +183,11 @@ EMAIL_USE_TLS = (
 )
 # Timeout байхгүй бол SMTP хаалттай орчинд хүсэлт мөнхөд өлгөөтэй үлддэг.
 EMAIL_TIMEOUT = int(os.environ.get("EMAIL_TIMEOUT", "20"))
+# Оношилгоо: EMAIL_DEBUG=true үед и-мэйл илгээж чадаагүй шалтгааныг (ямар
+# backend, ямар алдаа) API-гийн хариуд буцааж, дэлгэц дээр харуулна. Render
+# дээр shell байхгүй тул алдааг хурдан олоход тусална. Оношлож дууссаны
+# дараа устгаарай.
+EMAIL_DEBUG = os.environ.get("EMAIL_DEBUG", "false").lower() in ("1", "true", "yes")
 
 if RESEND_API_KEY or BREVO_API_KEY:
     _default_backend = "config.email_backends.HttpApiEmailBackend"
