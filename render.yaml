@@ -46,6 +46,12 @@ services:
         sync: false
       - key: RESEND_API_KEY
         sync: false
+      # Илгээгч хаяг: BREVO_SENDER_EMAIL + BREVO_SENDER_NAME бөглөж болно,
+      # эсвэл DEFAULT_FROM_EMAIL дээр "Нэр <хаяг>" бүтнээр нь бичнэ.
+      - key: BREVO_SENDER_EMAIL
+        sync: false
+      - key: BREVO_SENDER_NAME
+        sync: false
       - key: DEFAULT_FROM_EMAIL
         sync: false
       # Оношилгоо: түр зуур "true" болговол и-мэйл явахгүй байгаа яг

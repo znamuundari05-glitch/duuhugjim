@@ -21,6 +21,7 @@ import json
 import logging
 import urllib.error
 import urllib.request
+from email.header import decode_header
 from email.utils import parseaddr
 
 from django.conf import settings
@@ -41,9 +42,32 @@ class EmailApiError(Exception):
 
 
 def _split_address(address: str) -> tuple[str, str]:
-    """"Нэр <хаяг>" хэлбэрийг (нэр, хаяг) болгон салгана."""
+    """"Нэр <хаяг>" хэлбэрийг (нэр, хаяг) болгон салгана.
+
+    Django-гийн formataddr нь кирилл нэрийг RFC2047-оор кодолдог
+    (=?utf-8?b?...?=). SMTP-д тэр нь зөв боловч JSON API руу илгээвэл
+    хүлээн авагчид кодолсон хэлбэрээрээ харагдана. Тиймээс буцааж
+    энгийн UTF-8 текст болгоно.
+    """
     name, email = parseaddr(address or "")
-    return name, email or address or ""
+    if name:
+        try:
+            name = "".join(
+                part.decode(charset or "utf-8", "replace") if isinstance(part, bytes) else part
+                for part, charset in decode_header(name)
+            )
+        except Exception:
+            pass
+    return name.strip(), (email or address or "").strip()
+
+
+def _format_address(address: str) -> str:
+    """JSON API-д тохирох "Нэр <хаяг>" мөр (кирилл нэр кодлогдохгүй)."""
+    name, email = _split_address(address)
+    if not name:
+        return email
+    safe = name.replace("\\", "").replace('"', "")
+    return f'"{safe}" <{email}>'
 
 
 def _post_json(url: str, payload: dict, headers: dict) -> None:
@@ -92,11 +116,10 @@ class HttpApiEmailBackend(BaseEmailBackend):
         return sent
 
     def _send_resend(self, message, api_key: str) -> None:
-        from_email = message.from_email or settings.DEFAULT_FROM_EMAIL
         _post_json(
             "https://api.resend.com/emails",
             {
-                "from": from_email,
+                "from": _format_address(message.from_email or settings.DEFAULT_FROM_EMAIL),
                 "to": list(message.to),
                 "subject": message.subject,
                 "text": message.body,

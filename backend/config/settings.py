@@ -152,6 +152,8 @@ for _stream in (sys.stdout, sys.stderr):
     if hasattr(_stream, "reconfigure"):
         _stream.reconfigure(encoding="utf-8", errors="replace")
 
+from email.utils import formataddr  # noqa: E402
+
 # ---------------------------------------------------------------- И-мэйл
 # Баталгаажуулах код илгээх 3 горим. Орчны хувьсагчаар автоматаар сонгогдоно:
 #
@@ -197,8 +199,25 @@ else:
     _default_backend = "django.core.mail.backends.console.EmailBackend"
 EMAIL_BACKEND = os.environ.get("EMAIL_BACKEND", _default_backend)
 
+# Илгээгч хаяг. Дараалал:
+#   1) DEFAULT_FROM_EMAIL  ("Нэр <хаяг>" бүтэн хэлбэр)
+#   2) BREVO_SENDER_EMAIL / BREVO_SENDER_NAME  (Brevo-гийн нэр томьёонд дассан
+#      хүмүүст зориулав — Brevo дээр баталгаажуулсан илгээгчээ бичнэ)
+#   3) RESEND_SENDER_EMAIL / RESEND_SENDER_NAME
+#   4) SMTP-ийн хэрэглэгчийн хаяг
+# ⚠ Энэ хаяг тухайн үйлчилгээн дээр БАТАЛГААЖСАН байх ёстой, эс бөгөөс
+#   Brevo 400 "sender email is invalid" гэж буцаана.
+_sender_name = (
+    os.environ.get("BREVO_SENDER_NAME", "") or os.environ.get("RESEND_SENDER_NAME", "")
+).strip() or "Аялгуу"
+_sender_email = (
+    os.environ.get("BREVO_SENDER_EMAIL", "")
+    or os.environ.get("RESEND_SENDER_EMAIL", "")
+    or os.environ.get("EMAIL_SENDER_EMAIL", "")
+    or EMAIL_HOST_USER
+).strip()
 DEFAULT_FROM_EMAIL = os.environ.get("DEFAULT_FROM_EMAIL", "").strip() or (
-    f"Аялгуу <{EMAIL_HOST_USER}>" if EMAIL_HOST_USER else "Аялгуу <onboarding@resend.dev>"
+    formataddr((_sender_name, _sender_email)) if _sender_email else "Аялгуу <onboarding@resend.dev>"
 )
 SERVER_EMAIL = DEFAULT_FROM_EMAIL
 
