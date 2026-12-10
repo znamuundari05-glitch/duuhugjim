@@ -31,6 +31,15 @@ logger = logging.getLogger(__name__)
 TIMEOUT = 20
 
 
+class EmailApiError(Exception):
+    """И-мэйлийн API буцаасан алдаа — хариуны биеийг хамт авч явна.
+
+    Brevo-гийн хамгийн түгээмэл алдаа бол 400 "sender email is invalid"
+    буюу илгээгч хаяг баталгаажаагүй байх. Тэр тайлбар нь хариуны биед
+    байдаг тул алдааны мэдэгдэлд оруулж өгөх нь оношлоход чухал.
+    """
+
+
 def _split_address(address: str) -> tuple[str, str]:
     """"Нэр <хаяг>" хэлбэрийг (нэр, хаяг) болгон салгана."""
     name, email = parseaddr(address or "")
@@ -71,11 +80,11 @@ class HttpApiEmailBackend(BaseEmailBackend):
                 else:
                     self._send_brevo(message, brevo_key)
                 sent += 1
-            except urllib.error.HTTPError as exc:  # API-гийн алдааны биеийг log-д үлдээнэ
-                body = exc.read().decode("utf-8", "replace")
+            except urllib.error.HTTPError as exc:
+                body = exc.read().decode("utf-8", "replace").strip()
                 logger.error("И-мэйл API алдаа (%s): %s", exc.code, body)
                 if not self.fail_silently:
-                    raise
+                    raise EmailApiError(f"HTTP {exc.code} — {body[:400]}") from exc
             except Exception:
                 logger.exception("И-мэйл илгээхэд алдаа гарлаа")
                 if not self.fail_silently:

@@ -31,14 +31,20 @@ services:
       #
       # Шийдэл: и-мэйлийг HTTPS API-гаар илгээнэ. Доорхоос НЭГИЙГ нь Dashboard >
       # Environment дээр бөглөнө (sync: false тул repo-д хадгалагдахгүй):
-      #   RESEND_API_KEY   — https://resend.com (сард 3000 и-мэйл үнэгүй)
       #   BREVO_API_KEY    — https://brevo.com  (өдөрт 300 и-мэйл үнэгүй)
-      # Мөн DEFAULT_FROM_EMAIL-д баталгаажуулсан домэйны хаягаа бичнэ.
-      # Resend дээр домэйн баталгаажуулаагүй бол "Аялгуу <onboarding@resend.dev>"
-      # гэж түр ашиглаж болох ба зөвхөн өөрийн бүртгэлийн хаяг руу очно.
-      - key: RESEND_API_KEY
-        sync: false
+      #   RESEND_API_KEY   — https://resend.com (сард 3000 и-мэйл үнэгүй)
+      # Хоёулаа бөглөгдсөн бол Resend-ийг эхэлж сонгоно.
+      #
+      # ⚠ DEFAULT_FROM_EMAIL заавал БАТАЛГААЖСАН илгээгч хаяг байх ёстой:
+      #   Brevo > Settings > Senders, Domains & Dedicated IPs > Senders дээр
+      #   нэмж, и-мэйлээр ирэх холбоосоор баталгаажуулсан хаяг.
+      #   Бөглөөгүй бол EMAIL_HOST_USER-ийг ашиглах ба баталгаажаагүй үед
+      #   Brevo 400 "sender email is invalid" гэж буцаана.
+      # ⚠ Brevo-гийн түлхүүрийг "SMTP & API > API keys" хэсгээс авна
+      #   (xkeysib-... эхэлнэ). "SMTP keys" биш шүү.
       - key: BREVO_API_KEY
+        sync: false
+      - key: RESEND_API_KEY
         sync: false
       - key: DEFAULT_FROM_EMAIL
         sync: false
